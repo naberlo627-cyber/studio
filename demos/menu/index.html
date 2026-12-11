@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kahve Durağı — Menü</title>
+<meta name="description" content="Masa için QR menü örneği. Kategoriler, fiyatlar, alerjen notu.">
+<meta name="theme-color" content="#17110D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso:#17110D;
+  --espresso2:#1F1712;
+  --krem:#F3EBDD;
+  --sonuk:#A79C8B;
+  --altin:#D8A24A;
+  --cizgi:rgba(243,235,221,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--espresso);color:var(--krem);
+  font-family:"Inter Tight",system-ui,sans-serif;
+  font-size:16px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:86px;
+}
+.sar{max-width:560px;margin:0 auto;padding:0 20px}
+a{text-decoration:none;color:inherit}
+
+.bas{position:relative;padding:34px 0 26px;text-align:center;overflow:hidden}
+.bas::after{content:"";position:absolute;inset:auto -30% -70% -30%;height:200px;
+  background:radial-gradient(ellipse at center,rgba(216,162,74,.16),transparent 70%)}
+.ornek{display:inline-block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--altin);border:1px solid rgba(216,162,74,.4);border-radius:999px;
+  padding:5px 12px;margin-bottom:18px}
+.bas h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:500;font-size:clamp(30px,8vw,42px);
+  letter-spacing:-.03em;line-height:1}
+.bas p{margin-top:10px;font-size:13.5px;color:var(--sonuk);letter-spacing:.02em}
+.masa{position:absolute;top:22px;right:20px;font-family:"Bricolage Grotesque",sans-serif;
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--altin);
+  border:1px solid rgba(216,162,74,.34);border-radius:8px;padding:6px 10px}
+
+.tabbar{position:sticky;top:0;z-index:20;background:rgba(23,17,13,.94);
+  backdrop-filter:blur(10px);border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+.tablar{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+.tablar::-webkit-scrollbar{display:none}
+.tablar a{flex:none;font-size:13.5px;padding:8px 14px;border-radius:999px;
+  color:var(--sonuk);border:1px solid transparent;transition:.2s;white-space:nowrap}
+.tablar a.aktif{color:var(--espresso);background:var(--altin);font-weight:500}
+
+.bolum{padding:34px 0 10px;scroll-margin-top:64px}
+.bolum h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:500;font-size:15px;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--altin);
+  display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.bolum h2::after{content:"";flex:1;height:1px;background:var(--cizgi)}
+.urun{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid rgba(243,235,221,.07)}
+.urun:last-child{border-bottom:0}
+.urun .ad{font-size:16.5px;font-weight:500}
+.urun .acik{display:block;font-size:12.5px;color:var(--sonuk);font-weight:400;margin-top:3px;max-width:34ch}
+.urun .nokta{flex:1;border-bottom:1px dotted rgba(243,235,221,.22);transform:translateY(-4px)}
+.urun .fiyat{font-family:"Bricolage Grotesque",sans-serif;font-size:16px;color:var(--krem);white-space:nowrap}
+.etiket{display:inline-block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--altin);border:1px solid rgba(216,162,74,.35);border-radius:4px;
+  padding:2px 6px;margin-left:7px;vertical-align:2px}
+
+.altbar{position:fixed;left:0;right:0;bottom:0;z-index:30;
+  background:rgba(23,17,13,.96);backdrop-filter:blur(12px);border-top:1px solid var(--cizgi);
+  padding:12px 20px calc(12px + env(safe-area-inset-bottom))}
+.altbar .ic{max-width:560px;margin:0 auto;display:flex;gap:10px}
+.dugme{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px;border-radius:12px;font-size:14.5px;font-weight:500;
+  background:var(--altin);color:#231708;transition:transform .15s}
+.dugme:active{transform:scale(.985)}
+.dugme--soluk{background:transparent;color:var(--krem);border:1px solid var(--cizgi)}
+
+.dip{padding:34px 0 10px;text-align:center;font-size:12px;color:var(--sonuk);line-height:1.7}
+.dip b{color:var(--krem);font-weight:500}
+</style>
+</head>
+<body>
+
+<header class="bas">
+  <div class="sar">
+    <div class="masa">Masa 07</div>
+    <div class="ornek">Örnek menü</div>
+    <h1>Kahve Durağı</h1>
+    <p>Tepeköy · Torbalı · Her gün 08.00 – 23.00</p>
+  </div>
+</header>
+
+<nav class="tabbar">
+  <div class="tablar">
+    <a href="#kahve" class="aktif">Kahve</a>
+    <a href="#soguk">Soğuk</a>
+    <a href="#tatli">Tatlı</a>
+    <a href="#kahvalti">Kahvaltı</a>
+  </div>
+</nav>
+
+<main class="sar">
+
+  <section class="bolum" id="kahve">
+    <h2>Kahve</h2>
+    <div class="urun"><div><span class="ad">Türk kahvesi</span><span class="acik">Bakır cezvede, orta şekerli</span></div><div class="nokta"></div><div class="fiyat">60 ₺</div></div>
+    <div class="urun"><div><span class="ad">Espresso</span><span class="acik">Çift shot, tek origin</span></div><div class="nokta"></div><div class="fiyat">70 ₺</div></div>
+    <div class="urun"><div><span class="ad">Americano</span></div><div class="nokta"></div><div class="fiyat">85 ₺</div></div>
+    <div class="urun"><div><span class="ad">Flat white</span><span class="acik">Sütü buharla, ince köpük</span></div><div class="nokta"></div><div class="fiyat">95 ₺</div></div>
+    <div class="urun"><div><span class="ad">Latte</span><span class="etiket">çok satan</span></div><div class="nokta"></div><div class="fiyat">95 ₺</div></div>
+    <div class="urun"><div><span class="ad">Filtre kahve</span><span class="acik">Günün çekirdeği, V60</span></div><div class="nokta"></div><div class="fiyat">80 ₺</div></div>
+  </section>
+
+  <section class="bolum" id="soguk">
+    <h2>Soğuk</h2>
+    <div class="urun"><div><span class="ad">Ice latte</span></div><div class="nokta"></div><div class="fiyat">100 ₺</div></div>
+    <div class="urun"><div><span class="ad">Cold brew</span><span class="acik">16 saat soğuk demleme</span></div><div class="nokta"></div><div class="fiyat">105 ₺</div></div>
+    <div class="urun"><div><span class="ad">Limonata</span><span class="acik">Taze sıkım, naneli</span></div><div class="nokta"></div><div class="fiyat">80 ₺</div></div>
+    <div class="urun"><div><span class="ad">Matcha latte</span></div><div class="nokta"></div><div class="fiyat">110 ₺</div></div>
+  </section>
+
+  <section class="bolum" id="tatli">
+    <h2>Tatlı</h2>
+    <div class="urun"><div><span class="ad">Cheesecake</span><span class="acik">Frambuazlı, günlük</span></div><div class="nokta"></div><div class="fiyat">120 ₺</div></div>
+    <div class="urun"><div><span class="ad">Brownie</span><span class="acik">Cevizli, sıcak servis</span></div><div class="nokta"></div><div class="fiyat">95 ₺</div></div>
+    <div class="urun"><div><span class="ad">San Sebastian</span><span class="etiket">çok satan</span></div><div class="nokta"></div><div class="fiyat">130 ₺</div></div>
+  </section>
+
+  <section class="bolum" id="kahvalti">
+    <h2>Kahvaltı</h2>
+    <div class="urun"><div><span class="ad">Serpme kahvaltı</span><span class="acik">İki kişilik, 12 çeşit</span></div><div class="nokta"></div><div class="fiyat">420 ₺</div></div>
+    <div class="urun"><div><span class="ad">Menemen</span><span class="acik">Tereyağlı, kaşarlı</span></div><div class="nokta"></div><div class="fiyat">130 ₺</div></div>
+    <div class="urun"><div><span class="ad">Tost</span><span class="acik">Kaşar, sucuk ya da karışık</span></div><div class="nokta"></div><div class="fiyat">110 ₺</div></div>
+    <div class="urun"><div><span class="ad">Simit &amp; kaymak</span></div><div class="nokta"></div><div class="fiyat">90 ₺</div></div>
+  </section>
+
+  <div class="dip">
+    <b>Bu bir örnek menüdür.</b><br>
+    Gerçek menünüz, fotoğraflarınız ve fiyatlarınızla doldurulur.<br>
+    QR kod masaya konur, müşteri telefonundan açar.
+  </div>
+
+</main>
+
+<div class="altbar">
+  <div class="ic">
+    <a class="dugme dugme--soluk" href="#kahve">Menü başı</a>
+    <a class="dugme" href="https://wa.me/905016783621?text=Merhaba%2C%20men%C3%BC%20sitesi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">Bilgi al</a>
+  </div>
+</div>
+
+<script>
+const bolumler = [...document.querySelectorAll(".bolum")];
+const linkler = [...document.querySelectorAll(".tablar a")];
+
+const gozlemci = new IntersectionObserver((girisler) => {
+  girisler.forEach((g) => {
+    if (!g.isIntersecting) return;
+    linkler.forEach((a) => a.classList.toggle("aktif", a.getAttribute("href") === "#" + g.target.id));
+  });
+}, { rootMargin: "-64px 0px -60% 0px" });
+
+bolumler.forEach((b) => gozlemci.observe(b));
+</script>
+
+</body>
+</html>

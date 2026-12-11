@@ -1,0 +1,298 @@
+{
+  "slug": "simay",
+  "seo": {
+    "baslik": "Diyetisyen Simay Kurt — Beslenme Danışmanlığı | Torbalı, İzmir",
+    "aciklama": "Diyetisyen Simay Kurt: yüz yüze ve online beslenme danışmanlığı, detaylı vücut analizi, Vacu Activ ve Rollshape. Tepeköy, Torbalı / İzmir.",
+    "yil": 2026
+  },
+  "tema": {
+    "zemin": "#F7F6F1",
+    "zemin2": "#EBEFE4",
+    "zemin3": "#DCE3D2",
+    "metin": "#1F261F",
+    "soluk": "#5E6A5B",
+    "ikincil": "#6F8B5E",
+    "vurgu": "#3F6B4A",
+    "altin": "#A98B4F",
+    "cizgi": "rgba(31,38,31,.13)",
+    "cam": "rgba(247,246,241,.92)"
+  },
+  "yazi": {
+    "baslik": "Fraunces",
+    "govde": "Inter",
+    "baslikAd": "Fraunces",
+    "govdeAd": "Inter"
+  },
+  "marka": {
+    "ad": "Simay Kurt",
+    "alt": "diyetisyen",
+    "tam": "Diyetisyen Simay Kurt"
+  },
+  "iletisim": {
+    "telefon": "905303816320",
+    "instagram": "dyt.simaykurt",
+    "adres": "Tepeköy Mah. Ağalar Cad. Orhan Kurt Apt. No:16 K:1, 35860",
+    "ilce": "Torbalı",
+    "sehir": "İzmir",
+    "saatler": "",
+    "puan": "",
+    "yorumSayisi": 0
+  },
+  "ana": {
+    "baslik": "Sürdürebilir",
+    "vurgu": "bir beslenme planı.",
+    "metin": "Yüz yüze ve online beslenme danışmanlığı. İlk görüşme detaylı vücut analiziyle başlıyor, plan günlük hayatınıza göre kuruluyor.",
+    "gorsel": "../../assets/simay/hero.jpg",
+    "gorselAlt": "Beslenme danışmanlığı görüşmesi"
+  },
+  "manifesto": {
+    "buyuk": "Sadece zayıflatmak",
+    "vurgu": "değil.",
+    "not": "Her bireyin beslenme ihtiyacı farklıdır. Amacım danışanlarımı sadece zayıflatmak değil, hayatlarına sağlıklı alışkanlıklar kazandırmak."
+  },
+  "menu": {
+    "baslik": "Hizmetler,",
+    "vurgu": "danışmanlıklar.",
+    "metin": "İlk görüşmede beslenme alışkanlıklarınızı, sağlık geçmişinizi ve günlük düzeninizi konuşuyoruz. Plan buna göre kuruluyor.",
+    "fiyatNotu": "Güncel ücret bilgisi için telefonla ulaşabilirsiniz.",
+    "gruplar": [
+      {
+        "ad": "Beslenme danışmanlığı",
+        "not": "Yüz yüze ya da görüntülü.",
+        "kalemler": [
+          {
+            "ad": "Yüz yüze görüşme",
+            "not": "Klinikte"
+          },
+          {
+            "ad": "Online danışmanlık",
+            "not": "Görüntülü"
+          },
+          {
+            "ad": "Kilo ve iştah yönetimi",
+            "not": "Programlı"
+          },
+          {
+            "ad": "Glutensiz beslenme",
+            "not": "Özel beslenme"
+          }
+        ]
+      },
+      {
+        "ad": "Vücut analizi ve incelme",
+        "not": "Ölçümle başlayan takip.",
+        "kalemler": [
+          {
+            "ad": "Detaylı vücut analizi",
+            "not": "Klinikte"
+          },
+          {
+            "ad": "Vacu Activ",
+            "not": "Bölgesel"
+          },
+          {
+            "ad": "Rollshape",
+            "not": "Bölgesel"
+          }
+        ]
+      },
+      {
+        "ad": "Testler",
+        "not": "Beslenmeyi kişiye göre ayarlamak için.",
+        "kalemler": [
+          {
+            "ad": "Gıda intolerans testi (Pinner)",
+            "not": "Test"
+          },
+          {
+            "ad": "Gıda intoleransı danışmanlığı",
+            "not": "Danışmanlık"
+          }
+        ]
+      },
+      {
+        "ad": "Hastalıklarda beslenme",
+        "not": "Tanıya göre düzenlenen program.",
+        "kalemler": [
+          {
+            "ad": "Gut hastalığı ve beslenme",
+            "not": "Danışmanlık"
+          },
+          {
+            "ad": "Fonksiyonel tıp yaklaşımı",
+            "not": "Danışmanlık"
+          }
+        ]
+      }
+    ]
+  },
+  "imza": {
+    "baslik": "En çok",
+    "vurgu": "tercih edilenler.",
+    "metin": "Üç başlık, gelen danışanların çoğunun başladığı yer. Hepsi ilk görüşmeyle başlıyor.",
+    "kartlar": [
+      {
+        "ad": "Beslenme danışmanlığı",
+        "metin": "Alışkanlıklarınızı ve sağlık geçmişinizi konuşuyor, planı günlük düzeninize göre kuruyoruz.",
+        "fiyat": "Yüz yüze & online",
+        "gorsel": "../../assets/simay/danisma.jpg",
+        "alt": "Beslenme danışmanlığı görüşmesi"
+      },
+      {
+        "ad": "Detaylı vücut analizi",
+        "metin": "Yağ, kas ve su oranlarını ölçüyoruz. Program, ölçümün gösterdiğine göre kuruluyor.",
+        "fiyat": "Klinikte",
+        "gorsel": "../../assets/simay/olcu.jpg",
+        "alt": "Vücut ölçümü"
+      },
+      {
+        "ad": "Vacu Activ & Rollshape",
+        "metin": "Bölgesel incelmeye destek olan uygulamalar, beslenme programıyla birlikte ilerliyor.",
+        "fiyat": "Bölgesel incelme",
+        "gorsel": "../../assets/simay/plan.jpg",
+        "alt": "Beslenme planı"
+      }
+    ]
+  },
+  "galeri": {
+    "baslik": "Klinikten",
+    "vurgu": "kareler.",
+    "metin": "Klinik, görüşmeler ve mutfaktan. Daha fazlası Instagram'da.",
+    "gorseller": [
+      {
+        "src": "../../assets/simay/s1.jpg",
+        "alt": "Sebze kasesi",
+        "w": 700,
+        "h": 875
+      },
+      {
+        "src": "../../assets/simay/s2.jpg",
+        "alt": "Taze sebzeler",
+        "w": 800,
+        "h": 533
+      },
+      {
+        "src": "../../assets/simay/s3.jpg",
+        "alt": "Meyve tabağı",
+        "w": 700,
+        "h": 875
+      },
+      {
+        "src": "../../assets/simay/s4.jpg",
+        "alt": "Salata",
+        "w": 700,
+        "h": 700
+      },
+      {
+        "src": "../../assets/simay/s5.jpg",
+        "alt": "Tartı",
+        "w": 700,
+        "h": 700
+      }
+    ]
+  },
+  "ekip": {
+    "baslik": "Kim",
+    "vurgu": "yapacak?",
+    "metin": "",
+    "uyeler": []
+  },
+  "yorumlar": {
+    "baslik": "Danışanlar",
+    "vurgu": "ne diyor?",
+    "giris": "",
+    "liste": []
+  },
+  "adres": {
+    "baslik": "Bize",
+    "vurgu": "ulaşın.",
+    "metin": "İlk görüşme için formu doldurun ya da doğrudan arayın. Klinik Tepeköy'de, Ağalar Caddesi üzerinde."
+  },
+  "sayfalar": [
+    {
+      "id": "pg-ana",
+      "etiket": "Ana",
+      "ikon": "ana"
+    },
+    {
+      "id": "pg-menu",
+      "etiket": "Hizmetler",
+      "ikon": "menu"
+    },
+    {
+      "id": "pg-salon",
+      "etiket": "Klinik",
+      "ikon": "galeri"
+    },
+    {
+      "id": "pg-adres",
+      "etiket": "Adres",
+      "ikon": "konum"
+    }
+  ],
+  "ust": {
+    "baglantilar": [
+      {
+        "etiket": "Hizmetler",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Öne çıkanlar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Klinik",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Randevu",
+        "adres": "#randevu"
+      }
+    ]
+  },
+  "form": {
+    "hizmetler": [
+      "Yüz yüze beslenme danışmanlığı",
+      "Online beslenme danışmanlığı",
+      "Detaylı vücut analizi",
+      "Vacu Activ",
+      "Rollshape",
+      "Gıda intolerans testi (Pinner)",
+      "Glutensiz beslenme",
+      "Kilo ve iştah yönetimi",
+      "Kararsızım, danışmak istiyorum"
+    ],
+    "notYerTutucu": "Hedefinizi ve şikayetinizi kısaca yazabilirsiniz…",
+    "saatBaslangic": [
+      9,
+      0
+    ],
+    "saatBitis": [
+      18,
+      0
+    ],
+    "aralikDk": 30
+  },
+  "footer": {
+    "yapimci": "Site tasarımı: Naturation Studio",
+    "gezinmeBasligi": "Menü",
+    "baglantilar": [
+      {
+        "etiket": "Hizmetler",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Öne çıkanlar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Klinik",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Randevu",
+        "adres": "#randevu"
+      }
+    ]
+  }
+}

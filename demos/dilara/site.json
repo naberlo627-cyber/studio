@@ -1,0 +1,404 @@
+{
+  "slug": "dilara",
+  "seo": {
+    "baslik": "Dilara Toprak Beauty Center — Cilt Bakımı, Tırnak ve Makyaj | Torbalı, İzmir",
+    "aciklama": "Dilara Toprak Beauty Center: cilt bakımı, hydrafacial, protez tırnak, ipek kirpik ve makyaj. Torbalı, İzmir. Randevu için WhatsApp'tan yazın.",
+    "yil": 2026
+  },
+  "tema": {
+    "zemin": "#FBF6EF",
+    "zemin2": "#F2E7DB",
+    "zemin3": "#E9DACB",
+    "metin": "#231A17",
+    "soluk": "#6F6058",
+    "ikincil": "#B96F62",
+    "vurgu": "#C1502E",
+    "altin": "#B08D5F",
+    "cizgi": "rgba(35,26,23,.13)",
+    "cam": "rgba(251,246,239,.92)"
+  },
+  "yazi": {
+    "baslik": "Cormorant+Garamond",
+    "govde": "Jost",
+    "baslikAd": "Cormorant Garamond",
+    "govdeAd": "Jost"
+  },
+  "marka": {
+    "ad": "Dilara Toprak",
+    "alt": "beauty center",
+    "tam": "Dilara Toprak Beauty Center"
+  },
+  "iletisim": {
+    "telefon": "905324755335",
+    "instagram": "dilaratoprk",
+    "adres": "Ertuğrul Mah. 3018. Sk. No:28 A A-1, 35860",
+    "ilce": "Torbalı",
+    "sehir": "İzmir",
+    "saatler": "Her gün 09.00 – 18.30",
+    "puan": "5,0",
+    "yorumSayisi": 54
+  },
+  "ana": {
+    "baslik": "Kendinize ayırdığınız",
+    "vurgu": "en güzel zaman.",
+    "metin": "Cilt bakımı, tırnak, kirpik ve makyaj. Her uygulama öncesi cildinizi dinliyor, ne yaptığımızı anlatıyor ve acele etmeden çalışıyoruz.",
+    "gorsel": "../../assets/dilara/hero.jpg",
+    "gorselAlt": "Dilara Toprak Beauty Center makyaj uygulaması"
+  },
+  "manifesto": {
+    "buyuk": "Güzellik",
+    "vurgu": "aceleye gelmez.",
+    "not": "Yarım saatte ne yapılacağını bilen bir yerde, kendinizi daha iyi hissederek çıkarsınız."
+  },
+  "menu": {
+    "baslik": "Bakım menüsü,",
+    "vurgu": "açık fiyatlı.",
+    "metin": "Aşağıdaki fiyatlar tek seans içindir. Cildinize göre ek işlem gerekirse, başlamadan önce söylüyor ve onayınızı alıyoruz.",
+    "fiyatNotu": "Fiyatlar örnektir — salona teyit ettirilecek.",
+    "gruplar": [
+      {
+        "ad": "Cilt",
+        "not": "Cilt analizi, temizlik ve bakım.",
+        "kalemler": [
+          {
+            "ad": "Klasik cilt bakımı",
+            "fiyat": "1.200 ₺"
+          },
+          {
+            "ad": "Hydrafacial",
+            "fiyat": "2.400 ₺"
+          },
+          {
+            "ad": "Medikal cilt bakımı",
+            "fiyat": "1.800 ₺"
+          },
+          {
+            "ad": "Leke ve akne bakımı",
+            "fiyat": "1.600 ₺"
+          },
+          {
+            "ad": "Göz çevresi bakımı",
+            "fiyat": "700 ₺"
+          },
+          {
+            "ad": "G5 masajı",
+            "fiyat": "1.400 ₺"
+          },
+          {
+            "ad": "Ozon bakımı",
+            "fiyat": "1.100 ₺"
+          }
+        ]
+      },
+      {
+        "ad": "Tırnak",
+        "not": "El ve ayak, bakımdan tasarıma.",
+        "kalemler": [
+          {
+            "ad": "Protez tırnak",
+            "fiyat": "1.100 ₺"
+          },
+          {
+            "ad": "Kalıcı oje",
+            "fiyat": "700 ₺"
+          },
+          {
+            "ad": "Manikür",
+            "fiyat": "450 ₺"
+          },
+          {
+            "ad": "Pedikür",
+            "fiyat": "650 ₺"
+          },
+          {
+            "ad": "Nail art (tırnak başına)",
+            "fiyat": "80 ₺"
+          }
+        ]
+      },
+      {
+        "ad": "Vücut",
+        "not": "Bölgesel bakım ve sıkılaştırma.",
+        "kalemler": [
+          {
+            "ad": "Bölgesel zayıflama (seans)",
+            "fiyat": "1.800 ₺"
+          },
+          {
+            "ad": "Vücut bakımı",
+            "fiyat": "1.200 ₺"
+          }
+        ]
+      },
+      {
+        "ad": "Lazer",
+        "not": "Bölgeye göre seans.",
+        "kalemler": [
+          {
+            "ad": "Lazer epilasyon — küçük bölge",
+            "fiyat": "900 ₺"
+          },
+          {
+            "ad": "Lazer epilasyon — geniş bölge",
+            "fiyat": "1.600 ₺"
+          },
+          {
+            "ad": "Lazer epilasyon — tüm vücut",
+            "fiyat": "3.200 ₺"
+          }
+        ]
+      },
+      {
+        "ad": "Kirpik, kaş, makyaj",
+        "not": "Yüzün ifadesini değiştiren detaylar.",
+        "kalemler": [
+          {
+            "ad": "İpek kirpik",
+            "fiyat": "1.500 ₺"
+          },
+          {
+            "ad": "Kaş tasarımı",
+            "fiyat": "450 ₺"
+          },
+          {
+            "ad": "Kaş laminasyon",
+            "fiyat": "900 ₺"
+          },
+          {
+            "ad": "Gündüz makyajı",
+            "fiyat": "1.200 ₺"
+          },
+          {
+            "ad": "Gelin / gece makyajı",
+            "fiyat": "2.000 ₺"
+          }
+        ]
+      }
+    ]
+  },
+  "imza": {
+    "baslik": "En çok",
+    "vurgu": "tercih edilenler.",
+    "metin": "Üç uygulama, gelen müşterilerimizin yarısından fazlasının seçimi. Hepsi tek seansta, aynı gün içinde sonuç veriyor.",
+    "kartlar": [
+      {
+        "ad": "Hydrafacial",
+        "metin": "Derin temizlik, nemlendirme ve canlandırma tek seansta. Makyajsız, dinlenmiş bir ciltle çıkıyorsunuz.",
+        "fiyat": "2.400 ₺",
+        "sure": "60 dakika",
+        "gorsel": "../../assets/dilara/cilt.jpg",
+        "alt": "Cilt bakımı uygulaması"
+      },
+      {
+        "ad": "Protez tırnak",
+        "metin": "Doğal tırnağınıza zarar vermeyen uygulama, istediğiniz uzunluk ve formda. Ortalama üç hafta kalıcı.",
+        "fiyat": "1.100 ₺",
+        "sure": "90 dakika",
+        "gorsel": "../../assets/dilara/tirnak.jpg",
+        "alt": "Protez tırnak uygulaması"
+      },
+      {
+        "ad": "Gece makyajı",
+        "metin": "Davet, düğün, çekim. Cilt tonunuza uygun ürünlerle, gün boyu kaymayan bir makyaj.",
+        "fiyat": "2.000 ₺",
+        "sure": "75 dakika",
+        "gorsel": "../../assets/dilara/g5.jpg",
+        "alt": "Profesyonel makyaj uygulaması"
+      }
+    ]
+  },
+  "galeri": {
+    "baslik": "Salondan",
+    "vurgu": "kareler.",
+    "metin": "Mekân, uygulamalar ve detaylar. Daha fazlası Instagram'da.",
+    "gorseller": [
+      {
+        "src": "../../assets/dilara/g1.jpg",
+        "alt": "Saç ve bakım",
+        "w": 700,
+        "h": 875
+      },
+      {
+        "src": "../../assets/dilara/g3.jpg",
+        "alt": "Salon içi",
+        "w": 800,
+        "h": 533
+      },
+      {
+        "src": "../../assets/dilara/g4.jpg",
+        "alt": "Cilt bakımı",
+        "w": 700,
+        "h": 875
+      },
+      {
+        "src": "../../assets/dilara/g2.jpg",
+        "alt": "Bakım ürünleri",
+        "w": 700,
+        "h": 700
+      },
+      {
+        "src": "../../assets/dilara/makyaj.jpg",
+        "alt": "Makyaj fırçaları",
+        "w": 700,
+        "h": 700
+      }
+    ]
+  },
+  "ekip": {
+    "baslik": "Kim",
+    "vurgu": "yapacak?",
+    "metin": "Randevunuzu kimin alacağını bilerek gelin. Her uygulamanın bir uzmanı var.",
+    "uyeler": [
+      {
+        "mono": "DT",
+        "ad": "Dilara Toprak",
+        "rol": "Kurucu · cilt bakım uzmanı",
+        "metin": "On iki yıldır cilt bakımı üzerine çalışıyor. Her seansa cilt analiziyle başlar, ürünü cildin o günkü durumuna göre seçer."
+      },
+      {
+        "mono": "SY",
+        "ad": "Selin Yıldız",
+        "rol": "Tırnak sanatçısı",
+        "metin": "Protez tırnak ve nail art. Doğal tırnağı koruyan uygulama tekniğiyle çalışıyor, istediğiniz formu birlikte belirliyorsunuz."
+      },
+      {
+        "mono": "MA",
+        "ad": "Merve Aksoy",
+        "rol": "Kirpik ve kaş tasarımı",
+        "metin": "Yüz hatlarına göre kirpik ve kaş tasarımı. Doğal görünümden yana; abartılı setler yerine size yakışanı yapıyor."
+      }
+    ]
+  },
+  "yorumlar": {
+    "baslik": "Gelenler",
+    "vurgu": "ne diyor?",
+    "giris": "<b data-field=\"puan\"></b>. Aşağıdakiler gelen yorumlardan birkaçı.",
+    "liste": [
+      {
+        "yildiz": 5,
+        "metin": "Cildimde yıllardır çözemediğim kuruluk vardı. İlk seansta farkı gördüm, üçüncüde tamamen geçti. Ne yaptığını gerçekten bilen biri.",
+        "ad": "Elif K.",
+        "hizmet": "Hydrafacial"
+      },
+      {
+        "yildiz": 5,
+        "metin": "Tırnaklarım hep kırılırdı, başka yerde yaptırdığımda tırnağım incelmişti. Burada hem sağlıklı hem istediğim gibi oldu.",
+        "ad": "Zeynep A.",
+        "hizmet": "Protez tırnak"
+      },
+      {
+        "yildiz": 5,
+        "metin": "Düğün sabahı makyajımı yaptılar, gece 2'ye kadar tek leke kaymadı. Fotoğraflarda da çok doğal duruyor.",
+        "ad": "Melis D.",
+        "hizmet": "Gelin makyajı"
+      }
+    ]
+  },
+  "adres": {
+    "baslik": "Bize",
+    "vurgu": "ulaşın.",
+    "metin": "Randevu için formu doldurun ya da doğrudan arayın. Yol tarifi için adrese dokunun."
+  },
+  "form": {
+    "hizmetler": [
+      "Klasik cilt bakımı",
+      "Hydrafacial",
+      "Medikal cilt bakımı",
+      "Protez tırnak",
+      "Kalıcı oje",
+      "İpek kirpik",
+      "Kaş tasarımı",
+      "Lazer epilasyon",
+      "Gündüz makyajı",
+      "Gelin / gece makyajı",
+      "Kararsızım, danışmak istiyorum"
+    ],
+    "notYerTutucu": "Cildim hassas, uygulama öncesi bilgi almak istiyorum…",
+    "saatBaslangic": [
+      9,
+      0
+    ],
+    "saatBitis": [
+      18,
+      0
+    ],
+    "aralikDk": 30
+  },
+  "footer": {
+    "yapimci": "Site tasarımı: Naturation Studio",
+    "gezinmeBasligi": "Menü",
+    "baglantilar": [
+      {
+        "etiket": "Bakım menüsü",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "İmza uygulamalar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Galeri",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Ekip",
+        "adres": "#ekip"
+      },
+      {
+        "etiket": "Randevu",
+        "adres": "#randevu"
+      }
+    ]
+  },
+  "sayfalar": [
+    {
+      "id": "pg-ana",
+      "etiket": "Ana",
+      "ikon": "ana"
+    },
+    {
+      "id": "pg-menu",
+      "etiket": "Menü",
+      "ikon": "menu"
+    },
+    {
+      "id": "pg-salon",
+      "etiket": "Salon",
+      "ikon": "galeri"
+    },
+    {
+      "id": "pg-yorum",
+      "etiket": "Yorumlar",
+      "ikon": "yildiz"
+    },
+    {
+      "id": "pg-adres",
+      "etiket": "Adres",
+      "ikon": "konum"
+    }
+  ],
+  "ust": {
+    "baglantilar": [
+      {
+        "etiket": "Bakım menüsü",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "İmza uygulamalar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Galeri",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Ekip",
+        "adres": "#ekip"
+      },
+      {
+        "etiket": "Randevu",
+        "adres": "#randevu"
+      }
+    ]
+  }
+}

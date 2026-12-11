@@ -1,0 +1,302 @@
+{
+  "slug": "enza",
+  "seo": {
+    "baslik": "Enza Güzellik Konak — Lazer Epilasyon ve Cilt Bakımı | İzmir",
+    "aciklama": "Konak Zafertepe'de lazer epilasyon, cilt bakımı, bölgesel incelme, saç çoğaltma ve tırnak bakımı. Randevu ile çalışıyoruz.",
+    "yil": 2026
+  },
+  "tema": {
+    "zemin": "#F7F5F0",
+    "zemin2": "#EFEBE2",
+    "zemin3": "#E2DCCC",
+    "metin": "#171A17",
+    "soluk": "#5F6259",
+    "ikincil": "#4C6B57",
+    "vurgu": "#1B3B33",
+    "altin": "#B08A3E",
+    "cizgi": "rgba(23,26,23,.13)",
+    "cam": "rgba(247,245,240,.92)"
+  },
+  "yazi": {
+    "baslik": "Bodoni Moda",
+    "govde": "DM Sans",
+    "baslikAd": "Bodoni Moda",
+    "govdeAd": "DM Sans",
+    "baslikEksen": "0,400;0,500;0,600;1,400",
+    "govdeEksen": "300;400;500"
+  },
+  "marka": {
+    "ad": "Enza",
+    "alt": "Konak · İzmir",
+    "tam": "Enza Güzellik Merkezi Konak"
+  },
+  "iletisim": {
+    "telefon": "905060353501",
+    "instagram": "enzabeautykonak",
+    "adres": "Zafertepe Mah. Yeşillik Cad. (Karşı Cadde) No:41/A",
+    "ilce": "Konak",
+    "sehir": "İzmir",
+    "saatler": "Pazartesi–Cumartesi 09.30–19.30",
+    "puan": "",
+    "yorumSayisi": 0
+  },
+  "ana": {
+    "baslik": "Güzelliğinize",
+    "vurgu": "zaman ayırın.",
+    "metin": "Konak Zafertepe'de; lazer epilasyondan cilt bakımına, bölgesel incelmeden tırnak bakımına kadar tek adreste. Randevu ile çalışıyoruz.",
+    "gorsel": "../../assets/enza/hero.jpg",
+    "gorselAlt": "Cilt bakımı uygulaması"
+  },
+  "manifesto": {
+    "buyuk": "Buz lazer",
+    "vurgu": "ve cilt bakımı.",
+    "not": "Kıl yapısı, ten rengi ve hormonal duruma göre plan değişiyor. Seans sayısı ilk görüşmede, ücretsiz kıl analiziyle belirleniyor."
+  },
+  "menu": {
+    "baslik": "Uygulamalar,",
+    "vurgu": "tek listede.",
+    "metin": "Hangi uygulamanın size uygun olduğunu birlikte konuşuyoruz. Aşağıdakiler merkezimizde yapılan bakımlar.",
+    "fiyatNotu": "Fiyat; bölgeye, seans sayısına ve kullanılan ürüne göre değişiyor. Net tutarı ilk görüşmede söylüyoruz.",
+    "gruplar": [
+      {
+        "ad": "Lazer epilasyon",
+        "not": "Buz lazer başlıkları ve soğutma sistemiyle.",
+        "kalemler": [
+          {
+            "ad": "Tüm vücut",
+            "not": "Seans"
+          },
+          {
+            "ad": "Bölgesel",
+            "not": "Seans"
+          },
+          {
+            "ad": "Yüz bölgesi",
+            "not": "Seans"
+          }
+        ]
+      },
+      {
+        "ad": "Cilt bakımı",
+        "not": "Cilt tipinize göre planlanıyor.",
+        "kalemler": [
+          {
+            "ad": "Klasik cilt bakımı",
+            "not": "Bakım"
+          },
+          {
+            "ad": "Leke protokolleri",
+            "not": "Protokol"
+          },
+          {
+            "ad": "Hifu",
+            "not": "Uygulama"
+          }
+        ]
+      },
+      {
+        "ad": "Bölgesel incelme",
+        "not": "Bölgeye göre program.",
+        "kalemler": [
+          {
+            "ad": "Slimtone",
+            "not": "Seans"
+          },
+          {
+            "ad": "Bölgesel uygulama",
+            "not": "Seans"
+          }
+        ]
+      },
+      {
+        "ad": "Saç",
+        "not": "Saç çoğaltma uygulaması.",
+        "kalemler": [
+          {
+            "ad": "Saç çoğaltma",
+            "not": "Seans"
+          }
+        ]
+      },
+      {
+        "ad": "Tırnak bakımı",
+        "not": "El ve ayak bakımı.",
+        "kalemler": [
+          {
+            "ad": "Tırnak bakımı",
+            "not": "Bakım"
+          }
+        ]
+      }
+    ]
+  },
+  "imza": {
+    "baslik": "En çok",
+    "vurgu": "tercih edilenler.",
+    "metin": "Konak şubesinde en sık yapılan üç uygulama.",
+    "kartlar": [
+      {
+        "ad": "Cilt bakımı",
+        "metin": "Cilt tipine göre temizlik, nemlendirme ve leke bakımı.",
+        "fiyat": "",
+        "gorsel": "../../assets/enza/maske.jpg",
+        "alt": "Cilt bakımı"
+      },
+      {
+        "ad": "Bölgesel incelme",
+        "metin": "Slimtone ve bölgesel uygulamalarla sıkılaşma programı.",
+        "fiyat": "",
+        "gorsel": "../../assets/enza/masaj.jpg",
+        "alt": "Bölgesel incelme"
+      },
+      {
+        "ad": "Tırnak bakımı",
+        "metin": "El ve ayak bakımı, randevuyla.",
+        "fiyat": "",
+        "gorsel": "../../assets/enza/tirnak.jpg",
+        "alt": "Tırnak bakımı"
+      }
+    ]
+  },
+  "galeri": {
+    "baslik": "Merkezimizden",
+    "vurgu": "kareler.",
+    "metin": "Uygulama odaları ve bakımlardan. Daha fazlası Instagram'da.",
+    "gorseller": [
+      {
+        "src": "../../assets/enza/cilt.jpg",
+        "alt": "Cilt bakımı uygulaması",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "../../assets/enza/sac.jpg",
+        "alt": "Saç bakımı",
+        "w": 1400,
+        "h": 934
+      },
+      {
+        "src": "../../assets/enza/dinlenme.jpg",
+        "alt": "Bakım odası",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "../../assets/enza/serum.jpg",
+        "alt": "Bakım ürünleri",
+        "w": 1400,
+        "h": 2098
+      },
+      {
+        "src": "../../assets/enza/hero.jpg",
+        "alt": "Cilt bakımı cihazı",
+        "w": 1400,
+        "h": 2100
+      }
+    ]
+  },
+  "ekip": {
+    "baslik": "Kim",
+    "vurgu": "yapacak?",
+    "metin": "",
+    "uyeler": []
+  },
+  "yorumlar": {
+    "baslik": "Gelenler",
+    "vurgu": "ne diyor?",
+    "giris": "",
+    "liste": []
+  },
+  "adres": {
+    "baslik": "Bize",
+    "vurgu": "ulaşın.",
+    "metin": "Randevunuzu WhatsApp'tan, telefonla ya da formdan iletebilirsiniz. Zafertepe'de, Yeşillik Caddesi üzerindeyiz."
+  },
+  "sayfalar": [
+    {
+      "id": "pg-ana",
+      "etiket": "Ana",
+      "ikon": "ana"
+    },
+    {
+      "id": "pg-menu",
+      "etiket": "Uygulamalar",
+      "ikon": "menu"
+    },
+    {
+      "id": "pg-salon",
+      "etiket": "Merkez",
+      "ikon": "galeri"
+    },
+    {
+      "id": "pg-adres",
+      "etiket": "Adres",
+      "ikon": "konum"
+    }
+  ],
+  "ust": {
+    "baglantilar": [
+      {
+        "etiket": "Uygulamalar",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Öne çıkanlar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Merkez",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Randevu",
+        "adres": "#randevu"
+      }
+    ]
+  },
+  "form": {
+    "hizmetler": [
+      "Lazer epilasyon",
+      "Cilt bakımı",
+      "Leke protokolleri",
+      "Bölgesel incelme",
+      "Slimtone",
+      "Hifu",
+      "Saç çoğaltma",
+      "Tırnak bakımı",
+      "Kararsızım, danışmak istiyorum"
+    ],
+    "notYerTutucu": "Hangi bölge veya bakım için geldiğinizi kısaca yazabilirsiniz…",
+    "saatBaslangic": [
+      9,
+      30
+    ],
+    "saatBitis": [
+      19,
+      30
+    ],
+    "aralikDk": 30
+  },
+  "footer": {
+    "yapimci": "Site tasarımı: Naturation Studio",
+    "gezinmeBasligi": "Menü",
+    "baglantilar": [
+      {
+        "etiket": "Uygulamalar",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Öne çıkanlar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Merkez",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Adres",
+        "adres": "#randevu"
+      }
+    ]
+  }
+}

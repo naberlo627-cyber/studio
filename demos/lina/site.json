@@ -1,0 +1,202 @@
+{
+  "slug": "lina",
+  "seo": {
+    "baslik": "Lina Derma Güzellik Merkezi — Lazer Epilasyon ve Cilt Bakımı | Torbalı, İzmir",
+    "aciklama": "Lina Derma: lazer epilasyon, cilt bakımı, leke bakımı, bölgesel incelme ve ağda. Tepeköy, Torbalı / İzmir.",
+    "yil": 2026
+  },
+  "tema": {
+    "zemin": "#F9F7F8",
+    "zemin2": "#F0EAEE",
+    "zemin3": "#E4D9E0",
+    "metin": "#221A20",
+    "soluk": "#6A5E66",
+    "ikincil": "#9A6482",
+    "vurgu": "#6B2C4E",
+    "altin": "#B08D5F",
+    "cizgi": "rgba(34,26,32,.13)",
+    "cam": "rgba(249,247,248,.92)"
+  },
+  "yazi": {
+    "baslik": "Spectral",
+    "govde": "Manrope",
+    "baslikAd": "Spectral",
+    "govdeAd": "Manrope"
+  },
+  "marka": {
+    "ad": "Lina Derma",
+    "alt": "güzellik merkezi",
+    "tam": "Lina Derma Güzellik Merkezi"
+  },
+  "iletisim": {
+    "telefon": "905462054904",
+    "instagram": "linaderma_",
+    "adres": "Tepeköy Mah. Kazım Dirik Cad. Mehmet Tetik Apt. No:4 Kat:2 Daire:203, 35860",
+    "ilce": "Torbalı",
+    "sehir": "İzmir",
+    "saatler": "",
+    "puan": "5,0",
+    "yorumSayisi": 62
+  },
+  "ana": {
+    "baslik": "Cildiniz için",
+    "vurgu": "doğru adres.",
+    "metin": "Lazer epilasyondan cilt bakımına, Tepeköy'deki merkezimizde kişiye özel bakım planı. Google'da 5,0 — 62 değerlendirme.",
+    "gorsel": "../../assets/lina/hero.jpg",
+    "gorselAlt": "Cilt bakımı uygulaması"
+  },
+  "manifesto": {
+    "buyuk": "Bakımın",
+    "vurgu": "daha iyi hali.",
+    "not": "Cilt tipinize, mevsime ve günlük rutininize göre plan kuruyoruz. İlk randevuda cildinizi değerlendirip size uygun aralığı öneriyoruz."
+  },
+  "menu": {
+    "baslik": "Uygulamalar,",
+    "vurgu": "bakım planı.",
+    "metin": "Hangi bakımın size uygun olduğunu birlikte konuşuyoruz. Uygulama öncesinde cildinizi değerlendirip planı ona göre kuruyoruz.",
+    "fiyatNotu": "Fiyat; seçilen uygulamaya, kullanılan ürünlere ve süreye göre değişir. Randevu öncesindeki kısa görüşmede net bilgi paylaşıyoruz.",
+    "gruplar": [
+      {
+        "ad": "Lazer epilasyon",
+        "not": "Son teknoloji cihazlarla seans.",
+        "kalemler": [
+          { "ad": "Tüm vücut", "not": "Seans" },
+          { "ad": "Bölgesel", "not": "Seans" },
+          { "ad": "Yüz bölgesi", "not": "Seans" }
+        ]
+      },
+      {
+        "ad": "Cilt",
+        "not": "Cilt tipine göre bakım.",
+        "kalemler": [
+          { "ad": "Cilt bakımı", "not": "Bakım" },
+          { "ad": "Leke bakımı", "not": "Bakım" }
+        ]
+      },
+      {
+        "ad": "Vücut",
+        "not": "Bölgesel bakım ve incelme.",
+        "kalemler": [
+          { "ad": "Bölgesel incelme", "not": "Seans" },
+          { "ad": "Vücut bakımı", "not": "Bakım" }
+        ]
+      },
+      {
+        "ad": "Ağda",
+        "not": "Hassas cilt için uygun ürün ve teknik.",
+        "kalemler": [
+          { "ad": "Tüm vücut ağda", "not": "Uygulama" },
+          { "ad": "Bölgesel ağda", "not": "Uygulama" }
+        ]
+      },
+      {
+        "ad": "El, tırnak, kaş",
+        "not": "Detaylarda tamamlanan bakım.",
+        "kalemler": [
+          { "ad": "El ve tırnak bakımı", "not": "Bakım" },
+          { "ad": "Kaş tasarımı", "not": "Bakım" },
+          { "ad": "Kirpik uygulaması", "not": "Uygulama" }
+        ]
+      }
+    ]
+  },
+  "imza": {
+    "baslik": "En çok",
+    "vurgu": "tercih edilenler.",
+    "metin": "Tepeköy'deki merkezimizde en sık yapılan üç uygulama. Hepsi öncesinde kısa bir cilt değerlendirmesiyle başlıyor.",
+    "kartlar": [
+      {
+        "ad": "Lazer epilasyon",
+        "metin": "Son teknoloji cihazlarla, bölgeye göre planlanan seanslar. Uygulama öncesinde cilt ve tüy yapınızı değerlendiriyoruz.",
+        "fiyat": "Seans bazlı",
+        "gorsel": "../../assets/lina/seans.jpg",
+        "alt": "Uygulama odası"
+      },
+      {
+        "ad": "Cilt bakımı",
+        "metin": "Cilt tipinize göre temizlik, nemlendirme ve bakım. Sıklığı cildinizin durumuna göre birlikte belirliyoruz.",
+        "fiyat": "Cilt analiziyle",
+        "gorsel": "../../assets/lina/cilt.jpg",
+        "alt": "Cilt bakımı"
+      },
+      {
+        "ad": "Bölgesel incelme",
+        "metin": "Bölgesel bakım uygulamaları, kişiye özel planla ilerliyor. Seans aralığını birlikte belirliyoruz.",
+        "fiyat": "Bölgesel",
+        "gorsel": "../../assets/lina/tirnak.jpg",
+        "alt": "Salon içi"
+      }
+    ]
+  },
+  "galeri": {
+    "baslik": "Merkezimizden",
+    "vurgu": "kareler.",
+    "metin": "Uygulama odaları, detaylar ve günlük hayattan. Daha fazlası Instagram'da.",
+    "gorseller": [
+      { "src": "../../assets/lina/g1.jpg", "alt": "Salon içi", "w": 700, "h": 875 },
+      { "src": "../../assets/lina/g2.jpg", "alt": "Bakım alanı", "w": 800, "h": 533 },
+      { "src": "../../assets/lina/g3.jpg", "alt": "El ve ayak bakımı", "w": 700, "h": 875 },
+      { "src": "../../assets/lina/g4.jpg", "alt": "Tırnak bakımı", "w": 700, "h": 700 },
+      { "src": "../../assets/lina/g5.jpg", "alt": "Salon detayı", "w": 700, "h": 700 }
+    ]
+  },
+  "ekip": {
+    "baslik": "Kim",
+    "vurgu": "yapacak?",
+    "metin": "",
+    "uyeler": []
+  },
+  "yorumlar": {
+    "baslik": "Gelenler",
+    "vurgu": "ne diyor?",
+    "giris": "",
+    "liste": []
+  },
+  "adres": {
+    "baslik": "Bize",
+    "vurgu": "ulaşın.",
+    "metin": "Randevunuzu WhatsApp'tan, telefonla ya da formdan iletebilirsiniz. Hangi bakımın size uygun olduğunu da birlikte konuşabiliriz."
+  },
+  "sayfalar": [
+    { "id": "pg-ana", "etiket": "Ana", "ikon": "ana" },
+    { "id": "pg-menu", "etiket": "Uygulamalar", "ikon": "menu" },
+    { "id": "pg-salon", "etiket": "Merkez", "ikon": "galeri" },
+    { "id": "pg-adres", "etiket": "Adres", "ikon": "konum" }
+  ],
+  "ust": {
+    "baglantilar": [
+      { "etiket": "Uygulamalar", "adres": "#hizmetler" },
+      { "etiket": "Öne çıkanlar", "adres": "#imza" },
+      { "etiket": "Merkez", "adres": "#galeri" },
+      { "etiket": "Randevu", "adres": "#randevu" }
+    ]
+  },
+  "form": {
+    "hizmetler": [
+      "Lazer epilasyon",
+      "Cilt bakımı",
+      "Leke bakımı",
+      "Bölgesel incelme",
+      "Vücut bakımı",
+      "Ağda",
+      "El ve tırnak bakımı",
+      "Kaş tasarımı",
+      "Kirpik uygulaması",
+      "Kararsızım, danışmak istiyorum"
+    ],
+    "notYerTutucu": "Hangi bölge veya bakım için geldiğinizi kısaca yazabilirsiniz…",
+    "saatBaslangic": [10, 0],
+    "saatBitis": [19, 0],
+    "aralikDk": 30
+  },
+  "footer": {
+    "yapimci": "Site tasarımı: Naturation Studio",
+    "gezinmeBasligi": "Menü",
+    "baglantilar": [
+      { "etiket": "Uygulamalar", "adres": "#hizmetler" },
+      { "etiket": "Öne çıkanlar", "adres": "#imza" },
+      { "etiket": "Merkez", "adres": "#galeri" },
+      { "etiket": "Randevu", "adres": "#randevu" }
+    ]
+  }
+}

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naturation Studio — One-page websites for small businesses</title>
+<meta name="description" content="One-page websites for small businesses. Hand-coded in HTML, CSS and JavaScript. Fast, mobile-first, single file.">
+<meta property="og:title" content="Naturation Studio — One-page websites for small businesses">
+<meta property="og:description" content="Six businesses, six sites. Every one hand-coded, every one opens on a phone.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0C0C0D;
+  --bone:#F1EDE4;
+  --dim:#918C82;
+  --line:rgba(241,237,228,.16);
+  --hot:#FF4A1C;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);color:var(--bone);
+  font-family:"Inter Tight",system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--hot);color:#fff}
+a{color:inherit;text-decoration:none}
+.sar{max-width:var(--max);margin:0 auto;padding:0 26px}
+.disp{font-family:"Bricolage Grotesque",Georgia,serif;font-weight:400;letter-spacing:-.035em;line-height:.98}
+
+header{position:fixed;top:0;left:0;right:0;z-index:60;
+  background:linear-gradient(to bottom,rgba(12,12,13,.92),rgba(12,12,13,0));
+  transition:background .3s ease, backdrop-filter .3s ease}
+header.dolu{background:rgba(12,12,13,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.ust{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.imza{display:flex;align-items:baseline;gap:8px;font-family:"Bricolage Grotesque",sans-serif;
+  font-weight:600;font-size:19px;letter-spacing:-.02em}
+.imza i{font-style:normal;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.menu{display:flex;gap:30px;font-size:14.5px;color:#CFC9BE}
+.menu a{transition:color .2s}
+.menu a:hover{color:var(--hot)}
+.dugme{display:inline-flex;align-items:center;gap:9px;background:var(--bone);color:var(--ink);
+  padding:11px 20px;border-radius:999px;font-size:14px;font-weight:500;
+  transition:transform .2s ease,background .2s ease}
+.dugme:hover{transform:translateY(-2px);background:#fff}
+.dugme--hot{background:var(--hot);color:#fff}
+.dugme--hot:hover{background:#ff6339}
+.dugme--cizgi{background:transparent;color:var(--bone);border:1px solid var(--line)}
+.dugme--cizgi:hover{background:rgba(241,237,228,.07)}
+
+.hero{padding:150px 0 70px;position:relative}
+.etiket{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);
+  display:flex;align-items:center;gap:12px;margin-bottom:34px}
+.etiket::before{content:"";width:34px;height:1px;background:var(--hot)}
+.hero h1{font-size:clamp(46px,9.4vw,132px)}
+.hero h1 .satir{display:block}
+.hero h1 em{font-style:normal;color:var(--hot)}
+.hero .alt{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-top:44px}
+.hero p{font-size:clamp(15px,1.5vw,18px);color:#C8C2B7;max-width:44ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+
+.serit{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:15px 0;overflow:hidden;white-space:nowrap;background:#0A0A0B}
+.serit__ic{display:inline-flex;gap:44px;animation:kay 26s linear infinite;
+  font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.serit__ic b{color:var(--bone);font-weight:500}
+.serit__ic span::after{content:"·";margin-left:44px;color:var(--hot)}
+@keyframes kay{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.manife{padding:110px 0}
+.manife h2{font-size:clamp(30px,5vw,64px);max-width:20ch}
+.manife h2 em{font-style:normal;color:var(--dim)}
+.manife .uc{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:64px;
+  border-top:1px solid var(--line);padding-top:30px}
+.manife .uc div{font-size:14.5px;color:#B8B2A7}
+.manife .uc b{display:block;color:var(--bone);font-weight:500;margin-bottom:7px;font-size:15.5px}
+
+.isler{padding:20px 0 110px}
+.baslik-satir{display:flex;align-items:baseline;justify-content:space-between;
+  gap:20px;flex-wrap:wrap;margin-bottom:38px}
+.baslik-satir h2{font-size:clamp(26px,3.6vw,44px)}
+.baslik-satir p{font-size:14px;color:var(--dim);max-width:38ch}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.is--genis{grid-column:1/-1}
+.is--genis .is__kap{aspect-ratio:21/9}
+.is{display:block;position:relative;overflow:hidden;border-radius:6px;
+  border:1px solid var(--line);background:#111}
+.is__kap{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0F0F10}
+.is__kap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:top center;filter:saturate(.96);
+  transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .4s}
+.is:hover .is__kap img{transform:scale(1.035);filter:saturate(1.05)}
+.is__alt{display:flex;justify-content:space-between;align-items:center;
+  padding:16px 18px;border-top:1px solid var(--line);background:#0F0F10}
+.is__ad{font-family:"Bricolage Grotesque",sans-serif;font-size:18px;letter-spacing:-.01em}
+.is__sektor{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-top:2px}
+.is__ok{font-size:13px;color:var(--hot);opacity:0;transform:translateX(-6px);transition:.3s}
+.is:hover .is__ok{opacity:1;transform:translateX(0)}
+
+.surec{background:var(--bone);color:var(--ink);padding:110px 0}
+.surec .etiket{color:#6D6862}
+.surec .etiket::before{background:var(--ink)}
+.surec h2{font-size:clamp(28px,4.4vw,58px);margin-bottom:58px}
+.adimlar{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(12,12,13,.18)}
+.adim{padding:28px 26px 34px 0;border-right:1px solid rgba(12,12,13,.12)}
+.adim:last-child{border-right:0;padding-right:0}
+.adim b{font-family:"Bricolage Grotesque",sans-serif;font-size:13px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--hot);display:block;margin-bottom:16px}
+.adim h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:400;font-size:25px;
+  letter-spacing:-.02em;margin-bottom:9px}
+.adim p{font-size:14.5px;color:#5E5952;max-width:30ch}
+
+.paket{padding:110px 0;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.paket h2{font-size:clamp(28px,4.2vw,54px)}
+.paket .not{margin-top:22px;color:var(--dim);font-size:14.5px;max-width:40ch}
+.kutu{border:1px solid var(--line);border-radius:8px;padding:34px;background:#101011}
+.kutu .fiyat{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(38px,5vw,60px);
+  letter-spacing:-.03em;line-height:1}
+.kutu .fiyat span{font-size:15px;letter-spacing:0;color:var(--dim);margin-left:8px;font-family:"Inter Tight",sans-serif}
+.kutu ul{list-style:none;margin:26px 0 0;border-top:1px solid var(--line)}
+.kutu li{padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:#C4BEB3;
+  display:flex;gap:12px;align-items:baseline}
+.kutu li::before{content:"—";color:var(--hot);flex:none}
+.kutu .dip{font-size:12.5px;color:var(--dim);margin-top:20px}
+
+.iletisim{background:var(--bone);color:var(--ink);padding:120px 0}
+.iletisim h2{font-size:clamp(34px,6.6vw,84px);max-width:16ch}
+.iletisim .satirlar{margin-top:56px;border-top:1px solid rgba(12,12,13,.18)}
+.satirlar .satir{display:flex;justify-content:space-between;align-items:center;gap:20px;
+  padding:24px 0;border-bottom:1px solid rgba(12,12,13,.14);
+  transition:padding-left .25s ease,color .2s}
+.satirlar .satir:hover{padding-left:12px;color:var(--hot)}
+.satirlar .satir .ad{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(18px,2.6vw,30px);letter-spacing:-.02em}
+.satirlar .satir .deger{font-size:14px;color:#6D6862;text-align:right}
+
+footer{padding:44px 0 60px;display:flex;justify-content:space-between;gap:18px;
+  flex-wrap:wrap;font-size:13px;color:var(--dim);border-top:1px solid var(--line)}
+
+.rev{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rev.geldi{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .menu{display:none}
+  .hero{padding:118px 0 50px}
+  .hero .alt{grid-template-columns:1fr;gap:26px}
+  .hero .cta{justify-content:flex-start}
+  .manife .uc{grid-template-columns:1fr;gap:24px}
+  .grid{grid-template-columns:1fr}
+  .adimlar{grid-template-columns:1fr}
+  .adim{border-right:0;border-bottom:1px solid rgba(12,12,13,.12);padding:24px 0}
+  .paket{grid-template-columns:1fr;gap:34px}
+  .manife,.isler,.surec,.paket,.iletisim{padding-top:74px;padding-bottom:74px}
+}
+@media(prefers-reduced-motion:reduce){
+  .rev{opacity:1;transform:none;transition:none}
+  .serit__ic{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header id="ust">
+  <div class="sar ust">
+    <a class="imza" href="#top">Naturation <i>studio</i></a>
+    <nav class="menu">
+      <a href="#isler">Work</a>
+      <a href="#surec">Process</a>
+      <a href="#paket">Pricing</a>
+      <a href="#iletisim">Contact</a>
+      <a href="../index.html" hreflang="tr" title="Türkçe">TR</a>
+    </nav>
+    <a class="dugme dugme--hot" href="#iletisim" data-wa>WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="sar">
+      <div class="etiket rev">İzmir, Türkiye · 2026</div>
+      <h1 class="disp rev" style="transition-delay:.06s">
+        <span class="satir">A <em>one-page</em></span>
+        <span class="satir">site for a small</span>
+        <span class="satir">business.</span>
+      </h1>
+      <div class="alt">
+        <p class="rev" style="transition-delay:.14s">
+          Salon, clinic, studio, practice. Photos, services, address, phone and
+          booking — all on one page. No dashboard, no maintenance.
+        </p>
+        <div class="cta rev" style="transition-delay:.2s">
+          <a class="dugme" href="#isler">See the work</a>
+          <a class="dugme dugme--cizgi" href="#paket">What is included</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="serit" aria-hidden="true">
+    <div class="serit__ic">
+      <span><b>Single file</b></span><span>Mobile first</span><span>WhatsApp button</span>
+      <span>Booking form</span><span>Found on Google</span><span>Delivered in 1–2 days</span>
+      <span><b>Single file</b></span><span>Mobile first</span><span>WhatsApp button</span>
+      <span>Booking form</span><span>Found on Google</span><span>Delivered in 1–2 days</span>
+    </div>
+  </div>
+
+  <section class="manife">
+    <div class="sar">
+      <h2 class="disp rev">A site is not a showcase.<br>It is <em>a page that answers</em>.</h2>
+      <div class="uc">
+        <div class="rev"><b>Instagram is not enough</b>
+          A profile never shows up in a search. A business that Google cannot find
+          hands that customer to a competitor.</div>
+        <div class="rev" style="transition-delay:.08s"><b>One page is enough</b>
+          A small business does not need ten pages. What you do, where you are,
+          how to reach you — four things.</div>
+        <div class="rev" style="transition-delay:.16s"><b>Speed is a feature</b>
+          A heavy site is a site that does not open. Every page here is a single
+          file, images compressed, loading in under a second.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="isler" id="isler">
+    <div class="sar">
+      <div class="baslik-satir">
+        <h2 class="disp rev">Work</h2>
+        <p class="rev">Seven businesses, seven sites. Each built from scratch around the
+           business's own photos and details. Click to open.<br><br>
+           <a href="../demos/menu/" target="_blank" rel="noopener" style="color:var(--hot)">QR menu example →</a></p>
+      </div>
+      <div class="grid">
+        <a class="is is--genis rev" href="../demos/karavan/" target="_blank" rel="noopener">
+          <div class="is__kap"><img src="../assets/studio/karavan.jpg" alt="Campervan rental website" loading="lazy" width="1400" height="600"></div>
+          <div class="is__alt">
+            <div><div class="is__ad">Rota Karavan</div><div class="is__sektor">Campervan rental · İzmir</div></div>
+            <div class="is__ok">View site ↗</div>
+          </div>
+        </a>
+        <a class="is rev" href="../demos/dermami/" target="_blank" rel="noopener">
+          <div class="is__kap"><img src="../assets/studio/dermami.jpg" alt="Dermami Saç Merkezi website" loading="lazy" width="1100" height="687"></div>
+          <div class="is__alt">
+            <div><div class="is__ad">Dermami</div><div class="is__sektor">Hair clinic · İzmir</div></div>
+            <div class="is__ok">View site ↗</div>
+          </div>
+        </a>
+        <a class="is rev" href="../demos/enza/" target="_blank" rel="noopener" style="transition-delay:.06s">
+          <div class="is__kap"><img src="../assets/studio/enza.jpg" alt="Enza Güzellik Merkezi website" loading="lazy" width="1100" height="687"></div>
+          <div class="is__alt">
+            <div><div class="is__ad">Enza</div><div class="is__sektor">Skin care studio · Konak</div></div>
+            <div class="is__ok">View site ↗</div>
+          </div>
+        </a>
+        <a class="is rev" href="../demos/lina/" target="_blank" rel="noopener">
+          <div class="is__kap"><img src="../assets/studio/lina.jpg" alt="Lina Derma website" loading="lazy" width="1100" height="687"></div>
+          <div class="is__alt">
+            <div><div class="is__ad">Lina Derma</div><div class="is__sektor">Beauty clinic · Torbalı</div></div>
+            <div class="is__ok">View site ↗</div>
+          </div>
+        </a>
+        <a class="is rev" href="../demos/dilara/" target="_blank" rel="noopener" style="transition-delay:.06s">
+          <div class="is__kap"><img src="../assets/studio/dilara.jpg" alt="Dilara Toprak Beauty Center website" loading="lazy" width="1100" height="687"></div>
+          <div class="is__alt">
+            <div><div class="is__ad">Dilara Toprak</div><div class="is__sektor">Beauty center · Torbalı</div></div>
+            <div class="is__ok">View site ↗</div>
+          </div>
+        </a>
+        <a class="is rev" href="../demos/slimworld/" target="_blank" rel="noopener">
+          <div class="is__kap"><img src="../assets/studio/slimworld.jpg" alt="Slimworld website" loading="lazy" width="1100" height="687"></div>
+          <div class="is__alt">
+            <div><div class="is__ad">Slimworld</div><div class="is__sektor">Weight management · Bayraklı</div></div>
+            <div class="is__ok">View site ↗</div>
+          </div>
+        </a>
+        <a class="is rev" href="../demos/simay/" target="_blank" rel="noopener" style="transition-delay:.06s">
+          <div class="is__kap"><img src="../assets/studio/simay.jpg" alt="Diyetisyen Simay Kurt website" loading="lazy" width="1100" height="687"></div>
+          <div class="is__alt">
+            <div><div class="is__ad">Dyt. Simay Kurt</div><div class="is__sektor">Dietitian · Torbalı</div></div>
+            <div class="is__ok">View site ↗</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="surec" id="surec">
+    <div class="sar">
+      <div class="etiket rev">Process</div>
+      <h2 class="disp rev">Three steps, two days.</h2>
+      <div class="adimlar">
+        <div class="adim rev"><b>01</b><h3>Talk</h3>
+          <p>I ask what you do, where you are and what you want to stand out.
+             It takes ten minutes.</p></div>
+        <div class="adim rev" style="transition-delay:.08s"><b>02</b><h3>Draft</h3>
+          <p>I build the page with your real photos and details. You say what you
+             do not like, I fix it the same day.</p></div>
+        <div class="adim rev" style="transition-delay:.16s"><b>03</b><h3>Launch</h3>
+          <p>The site moves to your own domain. Because it is a single file,
+             there is nothing to maintain afterwards.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="paket"><div class="sar paket">
+    <div>
+      <h2 class="disp rev">One package,<br>no hidden fees.</h2>
+      <p class="not rev">Everything a small business needs, included. E-commerce,
+         memberships and dashboards are outside this package — I say that up front.</p>
+    </div>
+    <div class="kutu rev">
+      <div class="fiyat">300 <span>USD · one-off</span></div>
+      <ul>
+        <li>Single page, mobile-first design</li>
+        <li>Photos edited and compressed</li>
+        <li>WhatsApp and call buttons</li>
+        <li>Booking form (lands in WhatsApp or email)</li>
+        <li>Address, map link, opening hours</li>
+        <li>Domain connection and deployment</li>
+        <li>15 days of changes after launch</li>
+      </ul>
+      <div class="dip">Delivery: 1–2 days. Payment: half up front, half when the site goes live.</div>
+    </div>
+  </div></section>
+
+  <section class="iletisim" id="iletisim">
+    <div class="sar">
+      <h2 class="disp rev">Let's talk<br>about your site.</h2>
+      <div class="satirlar">
+        <a class="satir rev" href="#iletisim" data-wa>
+          <span class="ad">WhatsApp</span><span class="deger" data-tel-yazi>0501 678 36 21</span>
+        </a>
+        <div class="satir rev" style="transition-delay:.06s">
+          <span class="ad">Where</span><span class="deger">İzmir, Türkiye · remote, or in person</span>
+        </div>
+        <div class="satir rev" style="transition-delay:.12s">
+          <span class="ad">Delivery</span><span class="deger">1–2 days · half up front, half on launch</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="sar">
+  <span>Naturation Studio · İzmir, Türkiye</span>
+  <span>One-page websites · 2026</span>
+</footer>
+
+<script>
+const TEL = "905016783621";
+const INSTA = "";
+
+(function () {
+  const ok = /^90\d{10}$/.test(TEL);
+  const yazi = ok ? "0" + TEL.slice(2, 5) + " " + TEL.slice(5, 8) + " " + TEL.slice(8, 10) + " " + TEL.slice(10) : "";
+
+  document.querySelectorAll("[data-tel-yazi]").forEach(function (el) { if (yazi) el.textContent = yazi; });
+  document.querySelectorAll("[data-insta-yazi]").forEach(function (el) { if (INSTA) el.textContent = "@" + INSTA.replace(/^@/, ""); });
+  document.querySelectorAll("[data-tel]").forEach(function (a) { if (ok) a.href = "tel:+" + TEL; });
+  document.querySelectorAll("[data-wa]").forEach(function (a) {
+    if (ok) a.href = "https://wa.me/" + TEL + "?text=" + encodeURIComponent("Hello, I would like a website for my business.");
+  });
+  document.querySelectorAll("[data-insta]").forEach(function (a) {
+    if (INSTA) a.href = "https://instagram.com/" + INSTA.replace(/^@/, "");
+  });
+
+  const baslik = document.getElementById("ust");
+  addEventListener("scroll", function () {
+    baslik.classList.toggle("dolu", scrollY > 40);
+  }, { passive: true });
+
+  const gozlemci = new IntersectionObserver(function (girisler) {
+    girisler.forEach(function (g) {
+      if (g.isIntersecting) { g.target.classList.add("geldi"); gozlemci.unobserve(g.target); }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  document.querySelectorAll(".rev").forEach(function (el) { gozlemci.observe(el); });
+})();
+</script>
+
+</body>
+</html>

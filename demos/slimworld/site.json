@@ -1,0 +1,286 @@
+{
+  "slug": "slimworld",
+  "seo": {
+    "baslik": "Slimworld Bayraklı — Kilo Kontrol Merkezi | İzmir",
+    "aciklama": "Bayraklı Adalet Mahallesi'nde cihazlı antrenman, detaylı vücut analizi, diyetisyen ve antrenör desteği. Randevu ile çalışıyoruz.",
+    "yil": 2026
+  },
+  "tema": {
+    "zemin": "#F5F5F2",
+    "zemin2": "#EBEBE6",
+    "zemin3": "#DBDBD4",
+    "metin": "#0E1013",
+    "soluk": "#63666B",
+    "ikincil": "#1D4ED8",
+    "vurgu": "#0E1013",
+    "altin": "#C8A24A",
+    "cizgi": "rgba(14,16,19,.14)",
+    "cam": "rgba(245,245,242,.92)"
+  },
+  "yazi": {
+    "baslik": "Archivo",
+    "govde": "Karla",
+    "baslikAd": "Archivo",
+    "govdeAd": "Karla",
+    "baslikEksen": "0,500;0,600;0,700;1,500",
+    "govdeEksen": "400;500;600;700",
+    "agirlik": 600
+  },
+  "marka": {
+    "ad": "Slimworld",
+    "alt": "Bayraklı · İzmir",
+    "tam": "Slimworld Bayraklı"
+  },
+  "iletisim": {
+    "telefon": "905308712977",
+    "instagram": "slimworld.tr",
+    "adres": "Adalet Mah. 288/4 Sokak Kahyaoğlu Plaza No:10/A",
+    "ilce": "Bayraklı",
+    "sehir": "İzmir",
+    "saatler": "",
+    "puan": "",
+    "yorumSayisi": 0
+  },
+  "ana": {
+    "baslik": "Kilo kontrolü,",
+    "vurgu": "ölçümle başlar.",
+    "metin": "Bayraklı Adalet Mahallesi'nde; detaylı vücut analiziyle başlayan, diyetisyen ve antrenör desteğiyle ilerleyen bir program. Cihazlı antrenman, haftalık takip.",
+    "gorsel": "../../assets/slimworld/hero.jpg",
+    "gorselAlt": "Antrenman öncesi esneme"
+  },
+  "manifesto": {
+    "buyuk": "Her hafta ölçüm,",
+    "vurgu": "her hafta yeni plan.",
+    "not": "Program; vücut analizi, günlük düzen ve hedefe göre kuruluyor. Ölçümler haftalık tekrarlanıyor, plan ona göre güncelleniyor."
+  },
+  "menu": {
+    "baslik": "Programlar,",
+    "vurgu": "cihaz ve destek.",
+    "metin": "Cihazlı antrenman tek başına yeterli değil; ölçüm, beslenme ve takip aynı programın parçası.",
+    "fiyatNotu": "Ücret; seçilen programa, seans sayısına ve süreye göre değişiyor. Net tutarı ilk görüşmede söylüyoruz.",
+    "gruplar": [
+      {
+        "ad": "Cihazlı antrenman",
+        "not": "Kişiye göre kombinleniyor.",
+        "kalemler": [
+          {
+            "ad": "Vacu Activ",
+            "not": "Seans"
+          },
+          {
+            "ad": "Roll Shape",
+            "not": "Seans"
+          },
+          {
+            "ad": "Infrashape",
+            "not": "Seans"
+          },
+          {
+            "ad": "Infrastep",
+            "not": "Seans"
+          }
+        ]
+      },
+      {
+        "ad": "Destek programları",
+        "not": "Programın parçası.",
+        "kalemler": [
+          {
+            "ad": "Detaylı vücut analizi",
+            "not": "Analiz"
+          },
+          {
+            "ad": "Diyetisyen desteği",
+            "not": "Görüşme"
+          },
+          {
+            "ad": "Kişiye özel spor programı",
+            "not": "Program"
+          }
+        ]
+      },
+      {
+        "ad": "Takip",
+        "not": "Program boyunca.",
+        "kalemler": [
+          {
+            "ad": "Haftalık ölçüm",
+            "not": "Ölçüm"
+          },
+          {
+            "ad": "Program güncelleme",
+            "not": "Değerlendirme"
+          }
+        ]
+      }
+    ]
+  },
+  "imza": {
+    "baslik": "Üç",
+    "vurgu": "cihaz.",
+    "metin": "Merkezde en sık kullanılan üç cihaz. Hangisinin size uygun olduğu analizden sonra belirleniyor.",
+    "kartlar": [
+      {
+        "ad": "Vacu Activ",
+        "metin": "Vakumlu antrenman; bölgesel çalışma ve kas aktivasyonu.",
+        "fiyat": "",
+        "gorsel": "../../assets/slimworld/vacu.jpg",
+        "alt": "Vacu Activ seansı"
+      },
+      {
+        "ad": "Roll Shape",
+        "metin": "Mekanik titreşimle bölgesel çalışma.",
+        "fiyat": "",
+        "gorsel": "../../assets/slimworld/roll.jpg",
+        "alt": "Roll Shape seansı"
+      },
+      {
+        "ad": "Infrashape",
+        "metin": "Kızılötesi ısı ve titreşimle antrenman.",
+        "fiyat": "",
+        "gorsel": "../../assets/slimworld/infra.jpg",
+        "alt": "Infrashape seansı"
+      }
+    ]
+  },
+  "galeri": {
+    "baslik": "Merkezden",
+    "vurgu": "kareler.",
+    "metin": "Antrenman alanı, ölçüm ve günlük akıştan. Daha fazlası Instagram'da.",
+    "gorseller": [
+      {
+        "src": "../../assets/slimworld/g1.jpg",
+        "alt": "Antrenman ekipmanları",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "../../assets/slimworld/g2.jpg",
+        "alt": "Mat üzerinde çalışma",
+        "w": 1400,
+        "h": 2100
+      },
+      {
+        "src": "../../assets/slimworld/g3.jpg",
+        "alt": "Dambıl çalışması",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "../../assets/slimworld/g4.jpg",
+        "alt": "Antrenman",
+        "w": 1400,
+        "h": 2100
+      },
+      {
+        "src": "../../assets/slimworld/g5.jpg",
+        "alt": "Salon",
+        "w": 1400,
+        "h": 2096
+      }
+    ]
+  },
+  "ekip": {
+    "baslik": "Kim",
+    "vurgu": "yapacak?",
+    "metin": "",
+    "uyeler": []
+  },
+  "yorumlar": {
+    "baslik": "Gelenler",
+    "vurgu": "ne diyor?",
+    "giris": "",
+    "liste": []
+  },
+  "adres": {
+    "baslik": "Bize",
+    "vurgu": "ulaşın.",
+    "metin": "Randevunuzu WhatsApp'tan, telefonla ya da formdan iletebilirsiniz. Adalet Mahallesi'nde, Kahyaoğlu Plaza'dayız."
+  },
+  "sayfalar": [
+    {
+      "id": "pg-ana",
+      "etiket": "Ana",
+      "ikon": "ana"
+    },
+    {
+      "id": "pg-menu",
+      "etiket": "Programlar",
+      "ikon": "menu"
+    },
+    {
+      "id": "pg-salon",
+      "etiket": "Merkez",
+      "ikon": "galeri"
+    },
+    {
+      "id": "pg-adres",
+      "etiket": "Adres",
+      "ikon": "konum"
+    }
+  ],
+  "ust": {
+    "baglantilar": [
+      {
+        "etiket": "Programlar",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Cihazlar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Merkez",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Randevu",
+        "adres": "#randevu"
+      }
+    ]
+  },
+  "form": {
+    "hizmetler": [
+      "Vacu Activ",
+      "Roll Shape",
+      "Infrashape",
+      "Infrastep",
+      "Detaylı vücut analizi",
+      "Diyetisyen desteği",
+      "Kişiye özel spor programı",
+      "Kararsızım, danışmak istiyorum"
+    ],
+    "notYerTutucu": "Hedefinizi ve ne zamandır çalıştığınızı kısaca yazabilirsiniz…",
+    "saatBaslangic": [
+      10,
+      0
+    ],
+    "saatBitis": [
+      20,
+      0
+    ],
+    "aralikDk": 30
+  },
+  "footer": {
+    "yapimci": "Site tasarımı: Naturation Studio",
+    "gezinmeBasligi": "Menü",
+    "baglantilar": [
+      {
+        "etiket": "Programlar",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Cihazlar",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Merkez",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Adres",
+        "adres": "#randevu"
+      }
+    ]
+  }
+}

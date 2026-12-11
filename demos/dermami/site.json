@@ -1,0 +1,285 @@
+{
+  "slug": "dermami",
+  "seo": {
+    "baslik": "Dermami Saç Merkezi — İzmir | Saç Sağlığı ve Güçlendirme",
+    "aciklama": "İzmir'de saç sağlığı ve güçlendirme merkezi. Kişiye özel program, saç vitamin ve bakım uygulamaları. Randevu: 0553 600 07 70.",
+    "yil": 2026
+  },
+  "tema": {
+    "zemin": "#FAF8F5",
+    "zemin2": "#F1EDE7",
+    "zemin3": "#E3DCD2",
+    "metin": "#1A1614",
+    "soluk": "#6A625B",
+    "ikincil": "#8A5A3B",
+    "vurgu": "#2B2320",
+    "altin": "#B87333",
+    "cizgi": "rgba(26,22,20,.13)",
+    "cam": "rgba(250,248,245,.92)"
+  },
+  "yazi": {
+    "baslik": "Instrument Serif",
+    "govde": "Figtree",
+    "baslikAd": "Instrument Serif",
+    "govdeAd": "Figtree",
+    "baslikEksen": "0,400;1,400",
+    "govdeEksen": "300;400;500;600",
+    "agirlik": 400
+  },
+  "marka": {
+    "ad": "Dermami",
+    "alt": "saç merkezi",
+    "tam": "Dermami Saç Merkezi"
+  },
+  "iletisim": {
+    "telefon": "905536000770",
+    "instagram": "dermamibeauty",
+    "adres": "İzmir",
+    "ilce": "",
+    "sehir": "",
+    "saatler": "",
+    "puan": "",
+    "yorumSayisi": 0
+  },
+  "ana": {
+    "baslik": "Saçınız için",
+    "vurgu": "bilimsel bakım.",
+    "metin": "Dermami, İzmir'de saç sağlığı ve güçlendirme üzerine çalışan bir merkez. Mezoterapi, ışık bakımı ve saç vitamin uygulamaları kişiye özel planlanıyor.",
+    "gorsel": "../../assets/dermami/hero.jpg",
+    "gorselAlt": "Saç bakımı"
+  },
+  "manifesto": {
+    "buyuk": "Saç dökülmesi",
+    "vurgu": "tek bir sebeple olmuyor.",
+    "not": "Program kişiye göre kuruluyor: saç yapısı, saç derisinin durumu ve günlük alışkanlıklar birlikte değerlendiriliyor."
+  },
+  "menu": {
+    "baslik": "Uygulamalar,",
+    "vurgu": "kişiye özel.",
+    "metin": "Önce mevcut durumu konuşuyoruz, sonra uygulamaya karar veriyoruz. Aşağıdakiler merkezimizde yapılan işlemler.",
+    "fiyatNotu": "Ücret; uygulamaya ve seans sayısına göre değişiyor. Net tutarı görüşmede söylüyoruz.",
+    "gruplar": [
+      {
+        "ad": "Analiz ve plan",
+        "not": "Başlangıçta.",
+        "kalemler": [
+          {
+            "ad": "Saç ve deri analizi",
+            "not": "Analiz"
+          },
+          {
+            "ad": "Kişiye özel program",
+            "not": "Plan"
+          }
+        ]
+      },
+      {
+        "ad": "Uygulamalar",
+        "not": "Programa göre.",
+        "kalemler": [
+          {
+            "ad": "Mezoterapi",
+            "not": "Uygulama"
+          },
+          {
+            "ad": "Işık bakımı",
+            "not": "Uygulama"
+          },
+          {
+            "ad": "Saç vitamin uygulaması",
+            "not": "Uygulama"
+          },
+          {
+            "ad": "Saç güçlendirme",
+            "not": "Uygulama"
+          }
+        ]
+      },
+      {
+        "ad": "Takip",
+        "not": "Program boyunca.",
+        "kalemler": [
+          {
+            "ad": "Seans takibi",
+            "not": "Takip"
+          },
+          {
+            "ad": "Program güncelleme",
+            "not": "Değerlendirme"
+          }
+        ]
+      }
+    ]
+  },
+  "imza": {
+    "baslik": "Üç",
+    "vurgu": "adım.",
+    "metin": "Merkezde işler bu sırayla yürüyor: analiz, uygulama, takip.",
+    "kartlar": [
+      {
+        "ad": "Mezoterapi",
+        "metin": "Saç ve saç derisine uygulanan bakım, plana göre.",
+        "fiyat": "",
+        "gorsel": "../../assets/dermami/analiz.jpg",
+        "alt": "Mezoterapi uygulaması"
+      },
+      {
+        "ad": "Işık bakımı",
+        "metin": "Işık uygulamasıyla saç derisi bakımı.",
+        "fiyat": "",
+        "gorsel": "../../assets/dermami/guclendirme.jpg",
+        "alt": "Işık bakımı"
+      },
+      {
+        "ad": "Saç vitamin",
+        "metin": "Saç vitamin uygulaması, kişiye özel programla.",
+        "fiyat": "",
+        "gorsel": "../../assets/dermami/vitamin.jpg",
+        "alt": "Saç vitamin uygulaması"
+      }
+    ]
+  },
+  "galeri": {
+    "baslik": "Merkezden",
+    "vurgu": "kareler.",
+    "metin": "Uygulama odası ve günlük akıştan. Daha fazlası Instagram'da.",
+    "gorseller": [
+      {
+        "src": "../../assets/dermami/g1.jpg",
+        "alt": "Merkez",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "../../assets/dermami/g2.jpg",
+        "alt": "Saç yıkama",
+        "w": 1400,
+        "h": 2100
+      },
+      {
+        "src": "../../assets/dermami/g3.jpg",
+        "alt": "Saç kesimi",
+        "w": 1400,
+        "h": 2100
+      },
+      {
+        "src": "../../assets/dermami/g4.jpg",
+        "alt": "Makas ve tarak",
+        "w": 1400,
+        "h": 2100
+      },
+      {
+        "src": "../../assets/dermami/g5.jpg",
+        "alt": "Saç şekillendirme",
+        "w": 1400,
+        "h": 934
+      }
+    ]
+  },
+  "ekip": {
+    "baslik": "Kim",
+    "vurgu": "yapacak?",
+    "metin": "",
+    "uyeler": []
+  },
+  "yorumlar": {
+    "baslik": "Gelenler",
+    "vurgu": "ne diyor?",
+    "giris": "",
+    "liste": []
+  },
+  "adres": {
+    "baslik": "Bize",
+    "vurgu": "ulaşın.",
+    "metin": "Randevunuzu WhatsApp'tan, telefonla ya da formdan iletebilirsiniz."
+  },
+  "sayfalar": [
+    {
+      "id": "pg-ana",
+      "etiket": "Ana",
+      "ikon": "ana"
+    },
+    {
+      "id": "pg-menu",
+      "etiket": "Uygulamalar",
+      "ikon": "menu"
+    },
+    {
+      "id": "pg-salon",
+      "etiket": "Merkez",
+      "ikon": "galeri"
+    },
+    {
+      "id": "pg-adres",
+      "etiket": "Adres",
+      "ikon": "konum"
+    }
+  ],
+  "ust": {
+    "baglantilar": [
+      {
+        "etiket": "Uygulamalar",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Süreç",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Merkez",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Randevu",
+        "adres": "#randevu"
+      }
+    ]
+  },
+  "form": {
+    "hizmetler": [
+      "Saç ve deri analizi",
+      "Mezoterapi",
+      "Işık bakımı",
+      "Saç vitamin uygulaması",
+      "Saç güçlendirme",
+      "Kişiye özel program",
+      "Kararsızım, danışmak istiyorum"
+    ],
+    "notYerTutucu": "Saçınızla ilgili ne yaşadığınızı kısaca yazabilirsiniz…",
+    "saatBaslangic": [
+      10,
+      0
+    ],
+    "saatBitis": [
+      20,
+      0
+    ],
+    "aralikDk": 30
+  },
+  "footer": {
+    "yapimci": "Site tasarımı: Naturation Studio",
+    "gezinmeBasligi": "Menü",
+    "baglantilar": [
+      {
+        "etiket": "Uygulamalar",
+        "adres": "#hizmetler"
+      },
+      {
+        "etiket": "Süreç",
+        "adres": "#imza"
+      },
+      {
+        "etiket": "Merkez",
+        "adres": "#galeri"
+      },
+      {
+        "etiket": "Adres",
+        "adres": "#randevu"
+      }
+    ]
+  },
+  "ziyaret": {
+    "ns": "naturation",
+    "anahtar": "dermami"
+  }
+}

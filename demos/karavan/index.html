@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rota Karavan — İzmir'den karavan kiralama</title>
+<meta name="description" content="İzmir'den karavan kiralama. Rotanın başladığı yere teslim, günlük ve haftalık fiyat, WhatsApp'tan anında rezervasyon.">
+<meta property="og:title" content="Rota Karavan — İzmir'den karavan kiralama">
+<meta property="og:description" content="Yol nereye, karavan oraya. Üç araç, tek fiyat, teslim dahil.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12130F;
+  --sand:#EFE8D8;
+  --sand-2:#DDD3BE;
+  --dim:#8C8778;
+  --line:rgba(239,232,216,.14);
+  --hot:#E0561F;
+  --radius:2px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--ink);color:var(--sand);
+  font-family:"Inter Tight",system-ui,-apple-system,sans-serif;
+  font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:400;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.sar{width:min(1180px,100% - 48px);margin-inline:auto}
+
+/* başlık */
+header{position:sticky;top:0;z-index:20;background:rgba(18,19,15,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.ust{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.imza{display:flex;align-items:center;gap:10px;font-family:"Fraunces",serif;font-size:19px;letter-spacing:-.01em}
+.imza svg{flex:0 0 auto}
+.menu{display:flex;gap:26px;font-size:14.5px;color:var(--sand-2)}
+.menu a:hover{color:var(--hot)}
+.dugme{
+  display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:var(--radius);
+  background:var(--hot);color:#12130F;font-weight:600;font-size:14.5px;letter-spacing:.01em;
+  border:1px solid var(--hot);transition:background .2s,color .2s;
+}
+.dugme:hover{background:transparent;color:var(--hot)}
+.dugme--cizgi{background:transparent;color:var(--sand);border-color:var(--line)}
+.dugme--cizgi:hover{border-color:var(--sand);color:var(--sand)}
+
+/* hero */
+.hero{position:relative;padding:clamp(56px,9vw,110px) 0 0;overflow:hidden}
+.hero__arka{position:absolute;inset:0;z-index:0;opacity:.9;pointer-events:none}
+.hero__arka svg{width:100%;height:100%}
+.hero .sar{position:relative;z-index:1}
+.etiket{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.hero h1{font-size:clamp(44px,7.4vw,104px);line-height:.94;margin:20px 0 26px;max-width:16ch}
+.hero h1 em{font-style:italic;color:var(--hot)}
+.hero p{max-width:44ch;color:var(--sand-2);font-size:18px}
+
+/* rezervasyon çubuğu */
+.rez{
+  margin-top:clamp(40px,6vw,64px);background:var(--sand);color:var(--ink);
+  border-radius:var(--radius);padding:18px;display:grid;
+  grid-template-columns:1.1fr 1fr 1fr auto;gap:14px;align-items:end;
+  box-shadow:0 24px 60px -24px rgba(0,0,0,.8);
+}
+.alan{display:flex;flex-direction:column;gap:7px;min-width:0}
+.alan label{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:#6C6759}
+.alan select,.alan input{
+  font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;
+  border-bottom:1px solid rgba(18,19,15,.22);padding:7px 0;width:100%;border-radius:0;
+}
+.alan select:focus,.alan input:focus{outline:2px solid var(--hot);outline-offset:3px}
+.rez .dugme{height:52px;justify-content:center;width:100%;background:var(--ink);color:var(--sand);border-color:var(--ink)}
+.rez .dugme:hover{background:var(--hot);border-color:var(--hot);color:#12130F}
+
+/* şerit */
+.serit{border-block:1px solid var(--line);margin-top:clamp(46px,7vw,80px);padding:16px 0;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.serit__ic{display:flex;gap:44px;white-space:nowrap;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);width:max-content;animation:kaydir 34s linear infinite}
+@keyframes kaydir{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.serit__ic b{color:var(--sand);font-weight:500}
+
+/* bölüm */
+section{padding:clamp(64px,9vw,110px) 0}
+.baslik{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.baslik h2{font-size:clamp(32px,4.6vw,58px);line-height:1.02}
+.baslik p{max-width:38ch;color:var(--dim);margin:0;font-size:15.5px}
+
+/* filo */
+.filo{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.arac{border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:18px;transition:border-color .25s,background .25s}
+.arac:hover{border-color:rgba(224,86,31,.55);background:rgba(239,232,216,.03)}
+.arac__ust{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.arac h3{font-size:26px}
+.arac__tip{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+.arac__cizim{height:76px;display:flex;align-items:center;color:var(--sand-2);opacity:.75}
+.arac__cizim svg{width:100%;height:100%}
+.spec{display:grid;gap:9px;font-size:14.5px;color:var(--sand-2);margin:0;padding:0;list-style:none}
+.spec li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dotted rgba(239,232,216,.16);padding-bottom:8px}
+.spec span{color:var(--dim)}
+.arac__alt{display:flex;align-items:baseline;justify-content:space-between;margin-top:auto;padding-top:6px}
+.fiyat{font-family:"Fraunces",serif;font-size:30px;line-height:1}
+.fiyat small{font-family:"Inter Tight",sans-serif;font-size:12.5px;color:var(--dim);letter-spacing:.06em}
+
+/* adımlar */
+.adimlar{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.adim{background:var(--ink);padding:34px 28px}
+.adim b{display:block;font-family:"Fraunces",serif;font-size:14px;color:var(--hot);letter-spacing:.1em;margin-bottom:14px}
+.adim h3{font-size:24px;margin-bottom:10px}
+.adim p{margin:0;color:var(--dim);font-size:15px}
+
+/* rotalar */
+.rota{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rota a{border-top:1px solid var(--sand-2);padding-top:20px;display:block}
+.rota a:hover{border-color:var(--hot)}
+.rota b{display:block;font-family:"Fraunces",serif;font-size:23px;margin-bottom:8px}
+.rota span{color:var(--dim);font-size:14.5px}
+.rota em{display:block;margin-top:14px;font-style:normal;font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--hot)}
+
+/* koşullar */
+.kosul{display:grid;grid-template-columns:1fr 1fr;gap:0 46px}
+.kosul details{border-bottom:1px solid var(--line);padding:18px 0}
+.kosul summary{cursor:pointer;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.kosul summary::-webkit-details-marker{display:none}
+.kosul summary::after{content:"+";color:var(--hot)}
+.kosul details[open] summary::after{content:"–"}
+.kosul p{margin:12px 0 0;color:var(--dim);font-size:15px;max-width:52ch}
+
+/* iletişim */
+.son{border-top:1px solid var(--line);padding:clamp(64px,9vw,110px) 0}
+.son__ic{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:end}
+.son h2{font-size:clamp(36px,5.4vw,72px);line-height:1}
+.son h2 em{font-style:italic;color:var(--hot)}
+.satir{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding:16px 0;font-size:15.5px}
+.satir span:first-child{color:var(--dim)}
+footer{border-top:1px solid var(--line);padding:26px 0;display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--dim);flex-wrap:wrap}
+
+@media(prefers-reduced-motion:reduce){
+  .serit__ic{animation:none}
+  html{scroll-behavior:auto}
+}
+@media(max-width:900px){
+  .rez{grid-template-columns:1fr 1fr}
+  .rez .dugme{grid-column:1/-1}
+  .filo,.adimlar,.rota{grid-template-columns:1fr}
+  .kosul{grid-template-columns:1fr}
+  .son__ic{grid-template-columns:1fr;gap:34px}
+  .menu{display:none}
+}
+@media(max-width:520px){
+  .rez{grid-template-columns:1fr;padding:16px}
+  .sar{width:min(1180px,100% - 36px)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sar ust">
+    <a class="imza" href="#top">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <path d="M2 20h22" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M4 20V13l5-5 4 4 3-3 6 6v5" stroke="#E0561F" stroke-width="1.4" stroke-linejoin="round"/>
+        <circle cx="8" cy="20" r="2" fill="currentColor"/><circle cx="18" cy="20" r="2" fill="currentColor"/>
+      </svg>
+      Rota Karavan
+    </a>
+    <nav class="menu">
+      <a href="#filo">Araçlar</a>
+      <a href="#nasil">Nasıl çalışır</a>
+      <a href="#rotalar">Rotalar</a>
+      <a href="#kosullar">Koşullar</a>
+    </nav>
+    <a class="dugme" href="#rezervasyon" data-wa>Rezervasyon</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero__arka" aria-hidden="true">
+      <svg viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" fill="none">
+        <path d="M0 470 L180 330 L300 410 L430 260 L560 400 L700 300 L860 430 L1010 340 L1200 470" stroke="#33362A" stroke-width="1.2"/>
+        <path d="M0 540 L220 430 L380 500 L540 390 L700 500 L900 410 L1060 500 L1200 450" stroke="#2B2E24" stroke-width="1.2"/>
+        <path d="M-20 600 C220 560 380 620 620 580 C860 540 1010 600 1220 560" stroke="#E0561F" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="10 14"/>
+      </svg>
+    </div>
+    <div class="sar">
+      <div class="etiket">İzmir · günlük ve haftalık kiralama</div>
+      <h1>Yol nereye,<br><em>karavan</em> oraya.</h1>
+      <p>Üç araç, tek fiyat, teslim dahil. Rotanın başladığı yere getiriyoruz;
+         dönüşte de oradan alıyoruz. Ehliyetin yeterli, gerisi bizde.</p>
+    </div>
+
+    <div class="sar" id="rezervasyon">
+      <form class="rez" id="rezForm">
+        <div class="alan">
+          <label for="arac">Araç</label>
+          <select id="arac">
+            <option value="Mini Van — 2 kişi">Mini Van · 2 kişi</option>
+            <option value="Camper 4 — 4 kişi">Camper 4 · 4 kişi</option>
+            <option value="Büyük Karavan — 5 kişi">Büyük Karavan · 5 kişi</option>
+          </select>
+        </div>
+        <div class="alan">
+          <label for="alis">Alış tarihi</label>
+          <input type="date" id="alis" required>
+        </div>
+        <div class="alan">
+          <label for="iade">İade tarihi</label>
+          <input type="date" id="iade" required>
+        </div>
+        <button class="dugme" type="submit">Uygunluk sor</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="serit" aria-hidden="true">
+    <div class="serit__ic">
+      <span><b>Teslim dahil</b></span><span>Sigorta dahil</span><span>Depozito yok</span>
+      <span>7/24 destek</span><span>Haftalık %15 indirim</span>
+      <span><b>Teslim dahil</b></span><span>Sigorta dahil</span><span>Depozito yok</span>
+      <span>7/24 destek</span><span>Haftalık %15 indirim</span>
+    </div>
+  </div>
+
+  <section id="filo">
+    <div class="sar">
+      <div class="baslik">
+        <h2>Üç araç,<br>üç farklı yol.</h2>
+        <p>Hepsi 2021 ve üzeri, hepsi bakımlı. Fiyatlar günlük, sigorta ve teslim içinde.</p>
+      </div>
+      <div class="filo">
+        <article class="arac">
+          <div class="arac__ust"><h3>Mini Van</h3><div class="arac__tip">2 kişi</div></div>
+          <div class="arac__cizim" aria-hidden="true">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+              <path d="M26 58V34a4 4 0 014-4h92l16 14v14"/>
+              <path d="M36 30V20h56v10"/>
+              <path d="M40 36h34v14H40z"/><path d="M96 36h18v12H96z"/>
+              <circle cx="52" cy="58" r="7"/><circle cx="128" cy="58" r="7"/>
+            </svg>
+          </div>
+          <ul class="spec">
+            <li><span>Vites</span>Manuel</li>
+            <li><span>Yatak</span>2 kişilik</li>
+            <li><span>Mutfak</span>Var</li>
+            <li><span>Tüketim</span>7,4 lt/100 km</li>
+          </ul>
+          <div class="arac__alt">
+            <div class="fiyat">2.500 <small>TL / gün</small></div>
+            <a href="#rezervasyon" data-wa>Rezervasyon</a>
+          </div>
+        </article>
+
+        <article class="arac">
+          <div class="arac__ust"><h3>Camper 4</h3><div class="arac__tip">4 kişi</div></div>
+          <div class="arac__cizim" aria-hidden="true">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+              <path d="M20 58V30a4 4 0 014-4h116l20 14v18"/>
+              <path d="M30 26V16h90v10"/>
+              <path d="M38 32h30v16H38z"/><path d="M76 32h30v16H76z"/>
+              <path d="M114 30v28"/>
+              <circle cx="48" cy="58" r="7"/><circle cx="146" cy="58" r="7"/>
+            </svg>
+          </div>
+          <ul class="spec">
+            <li><span>Vites</span>Otomatik</li>
+            <li><span>Yatak</span>4 kişilik</li>
+            <li><span>Mutfak</span>Var + buzdolabı</li>
+            <li><span>Tüketim</span>8,9 lt/100 km</li>
+          </ul>
+          <div class="arac__alt">
+            <div class="fiyat">3.800 <small>TL / gün</small></div>
+            <a href="#rezervasyon" data-wa>Rezervasyon</a>
+          </div>
+        </article>
+
+        <article class="arac">
+          <div class="arac__ust"><h3>Büyük Karavan</h3><div class="arac__tip">5 kişi</div></div>
+          <div class="arac__cizim" aria-hidden="true">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+              <path d="M16 58V30a4 4 0 014-4h116l28 14v18"/>
+              <path d="M28 26V14h50v12"/>
+              <path d="M88 32h34v16H88z"/>
+              <path d="M140 26v32"/>
+              <circle cx="46" cy="58" r="7.5"/><circle cx="152" cy="58" r="7.5"/>
+            </svg>
+          </div>
+          <ul class="spec">
+            <li><span>Vites</span>Otomatik</li>
+            <li><span>Yatak</span>5 kişilik</li>
+            <li><span>Mutfak</span>Var + duş</li>
+            <li><span>Tüketim</span>10,2 lt/100 km</li>
+          </ul>
+          <div class="arac__alt">
+            <div class="fiyat">5.200 <small>TL / gün</small></div>
+            <a href="#rezervasyon" data-wa>Rezervasyon</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nasil">
+    <div class="sar">
+      <div class="baslik">
+        <h2>Üç adım,<br>bir telefon.</h2>
+        <p>Kiralama işini uzatmıyoruz. Tarih, araç, teslim yeri — gerisi bizde.</p>
+      </div>
+      <div class="adimlar">
+        <div class="adim"><b>01</b><h3>Tarih seç</h3>
+          <p>Yukarıdaki çubuktan aracı ve tarihleri seç. WhatsApp'tan uygunluk cevabı gelir.</p></div>
+        <div class="adim"><b>02</b><h3>Teslim al</h3>
+          <p>Karavanı rotanın başladığı yere getiriyoruz. Ehliyet ve kimlik yeterli.</p></div>
+        <div class="adim"><b>03</b><h3>Yola çık</h3>
+          <p>Dönüşte aynı yere bırakıyorsun. Temizlik ve yakıt farkı dışında ek ücret yok.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rotalar">
+    <div class="sar">
+      <div class="baslik">
+        <h2>Nereye<br>gidilir.</h2>
+        <p>Üç rota, üç farklı süre. Her biri için hazır liste veriyoruz.</p>
+      </div>
+      <div class="rota">
+        <a href="#rezervasyon" data-wa><b>İç Ege</b><span>3 gün · 420 km · zeytinlikler, köyler, sakin koylar</span><em>Başlangıç</em></a>
+        <a href="#rezervasyon" data-wa><b>Likya Yolu</b><span>6 gün · 780 km · Kaş, Patara, Ölüdeniz</span><em>En çok seçilen</em></a>
+        <a href="#rezervasyon" data-wa><b>Kaz Dağları</b><span>4 gün · 560 km · orman, dere, soğuk su</span><em>Yaz için ideal</em></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="kosullar">
+    <div class="sar">
+      <div class="baslik"><h2>Koşullar</h2><p>Küçük yazı, büyük sürpriz olmasın diye.</p></div>
+      <div class="kosul">
+        <details open><summary>Ehliyet ve yaş</summary><p>B sınıfı ehliyet ve en az 2 yıl ehliyet yaşı yeterli. 21 yaş altı için ek sürücü bildirimi gerekir.</p></details>
+        <details><summary>Depozito</summary><p>Depozito almıyoruz. Hasar durumunda sigorta kapsamı dışındaki tutar fatura ile yansıtılır.</p></details>
+        <details><summary>Yakıt ve temizlik</summary><p>Araç dolu teslim edilir, dolu iade beklenir. Temizlik ücretsiz; aşırı kirli iadede 750 TL.</p></details>
+        <details><summary>İptal</summary><p>7 gün öncesine kadar ücretsiz iptal. Son 7 günde bir günlük ücret kesilir.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="son">
+    <div class="sar son__ic">
+      <div>
+        <h2>Tarih var mı,<br><em>yaz bir.</em></h2>
+      </div>
+      <div>
+        <a class="satir" href="#rezervasyon" data-wa><span>WhatsApp</span><span>0501 678 36 21</span></a>
+        <div class="satir"><span>Nerede</span><span>Torbalı, İzmir · teslim Türkiye geneli</span></div>
+        <div class="satir"><span>Sezon</span><span>Nisan – Ekim · haftalık %15 indirim</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="sar">
+  <span>Rota Karavan · Torbalı, İzmir</span>
+  <span>Örnek site · Naturation Studio</span>
+</footer>
+
+<script>
+const TEL = "905016783621";
+
+(function () {
+  const wa = document.querySelectorAll("[data-wa]");
+  const form = document.getElementById("rezForm");
+  const arac = document.getElementById("arac");
+  const alis = document.getElementById("alis");
+  const iade = document.getElementById("iade");
+
+  const bugun = new Date().toISOString().slice(0, 10);
+  alis.min = bugun; iade.min = bugun;
+
+  function tarih(yazi) {
+    if (!yazi) return "";
+    const [y, a, g] = yazi.split("-");
+    return g + "." + a + "." + y;
+  }
+
+  function mesaj(ek) {
+    return "Merhaba, karavan kiralamak istiyorum."
+      + (ek ? "\n" + ek : "");
+  }
+
+  function baglanti(metin) {
+    return "https://wa.me/" + TEL + "?text=" + encodeURIComponent(metin);
+  }
+
+  wa.forEach(function (a) { a.href = baglanti(mesaj("")); });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!alis.value || !iade.value) return;
+    if (iade.value < alis.value) { iade.setCustomValidity("İade tarihi alıştan önce olamaz."); iade.reportValidity(); return; }
+    iade.setCustomValidity("");
+    const metin = mesaj(
+      "Araç: " + arac.value +
+      "\nAlış: " + tarih(alis.value) +
+      "\nİade: " + tarih(iade.value)
+    );
+    window.location.href = baglanti(metin);
+  });
+})();
+</script>
+</body>
+</html>
